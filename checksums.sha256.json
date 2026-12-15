@@ -1,0 +1,5347 @@
+[
+ {
+  "path": ".gitattributes",
+  "size": 96238,
+  "sha256": "e02eb276fbb0143b9d8c608976799930278e275575831345b95420d2a6305079"
+ },
+ {
+  "path": "README.md",
+  "size": 11014,
+  "sha256": "25473adf26cae424788b18047109459dd9bfd75bcc8f58775afcdaa76e492cb5"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/0-116.tar",
+  "size": 21473116160,
+  "sha256": "60be1aa1a6ddf8f29f28d03d1bbe142362862f15bb2efe526bb31ec574e42341"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/1010-1077.tar",
+  "size": 21433098240,
+  "sha256": "1a158ee541605656a5bc50b984551a467dd703f3428535a9154480019646e633"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/1078-1215.tar",
+  "size": 21394114560,
+  "sha256": "ef274385b38f70d4d5822f18152cb9a93052d2053482a13e0230ff973d7bfc0e"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/117-234.tar",
+  "size": 21362790400,
+  "sha256": "adfbc645690a555a78a0e468f72736035cf57dfd9b992d27d291c3c1fffa240a"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/1216-1357.tar",
+  "size": 21327564800,
+  "sha256": "c5a41129ceeb1cb0967246ca9ce1b9638345e10aa8d9d016d277983f85ff18e1"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/1358-1501.tar",
+  "size": 21360680960,
+  "sha256": "c1756acd86e2b500efcacb92f707e380dd6c996d98e96fc7bf62179a32d33568"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/1502-1637.tar",
+  "size": 21350758400,
+  "sha256": "16d3886c749f39156bd0b1f4f1b9b766fbf81293421b09d0d4868c88413c93d8"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/1638-1770.tar",
+  "size": 21432944640,
+  "sha256": "83e882fc6824c890cb493be10b20fc37913289f13f20f92497c9264a569a06d7"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/1771-1901.tar",
+  "size": 21339750400,
+  "sha256": "7adcdfc5ec1be88d95adef3237e8f1a4dd9ff3e6a333e747094c8ad8339f4c16"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/1902-2031.tar",
+  "size": 21344993280,
+  "sha256": "46990693b8c6c1d326fca60e59250315734ad4c752fdfab89802c83a58d98842"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/2032-2171.tar",
+  "size": 21382758400,
+  "sha256": "e4d57681a8575186c3f82bc99bcca8c22f8f69dddc2c163c4297bd165be2f0a1"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/2172-2303.tar",
+  "size": 21421568000,
+  "sha256": "28b111b9452504cc3b88c357b34b3fa9379c74f20f6a280f3c5f058637903374"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/2304-2451.tar",
+  "size": 21322792960,
+  "sha256": "6b370410f0d0918ecb3f2ba75215f4cd2baff202354c9f41a679af3b7124b318"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/235-357.tar",
+  "size": 21459159040,
+  "sha256": "8abd4451f027ff95f6c1d03db2afff6eeeb88790008d85ded9d7a9d12b9b1e75"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/2452-2599.tar",
+  "size": 21448192000,
+  "sha256": "08b246398d6353061a67fad0e8a59814d6ab042d8e075c24fd5f6ad2a1e60cc2"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/2600-2738.tar",
+  "size": 21444126720,
+  "sha256": "d4a9107592e72b59c355824313eb5d023127d52973de9db5ebc2a5192dc64d1d"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/2739-2877.tar",
+  "size": 21444126720,
+  "sha256": "543d174f4c73d1c734aafa03352817588332dc0b8a8cb0bc118f0ca5a8d62e49"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/2878-3019.tar",
+  "size": 21357352960,
+  "sha256": "20f9ab9338f0f048949cb9e2e6d2d4db5f2f6e7b05ae9b014f51e1f3d87c1c42"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/3020-3161.tar",
+  "size": 21357352960,
+  "sha256": "930902d1095b3ea5c75976324c9607f70e53f248761e19173d0798ae4770bc1b"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/3162-3299.tar",
+  "size": 21315092480,
+  "sha256": "ebf6d8864da5b8c1ad265894cf3edd415d7054c036c319aabfd8e19512123070"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/3300-3438.tar",
+  "size": 21402408960,
+  "sha256": "4f7b933ec0de9a3542d030528019b521b6318223eeea90550ffe16dc65e71f6f"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/3439-3585.tar",
+  "size": 21413232640,
+  "sha256": "8d86ab10825b4c7541063b03b8240b0e57d12f9fb3a9b7ce6eda8ae5962b1564"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/358-484.tar",
+  "size": 21352908800,
+  "sha256": "c5f6d991fcaac42f7bcdcf34924a14a6d3cbd60557da198ee5800d881f8f7833"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/3586-3736.tar",
+  "size": 21438248960,
+  "sha256": "a2502794a34a31c7f03c37fa9f0235946ca0021dd76f9f0126a5e6a60854e58a"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/3737-3887.tar",
+  "size": 21418649600,
+  "sha256": "f9bcb8dbb416af165570fc7cc66a15cb84c5c269554f6c04242fee9c72636ddd"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/3888-4034.tar",
+  "size": 21444710400,
+  "sha256": "74f3dd9105e493b1e64f9a062ab6a2902a15c35ace7f60835c1901608fd76063"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/4035-4180.tar",
+  "size": 21438187520,
+  "sha256": "96a5897af8d9c433e4b40cbcd90b9e859288eaca3c7d417344193802d4b7f2ef"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/4181-4326.tar",
+  "size": 21373276160,
+  "sha256": "c6f4e198baef1163c9b4bf6a94c3ce5bf83f52a05d931cf71c0487e333a9e9c0"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/485-616.tar",
+  "size": 21472686080,
+  "sha256": "20183f3379d2b0e873aa288a39a28d6cdf5ff525efbc9ae8e2ae4a23421cbac9"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/617-720.tar",
+  "size": 21197486080,
+  "sha256": "f9574c990332819a677f78feb221a5c2d70f5905a6bc58fb2d387ecd596fd787"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/721-793.tar",
+  "size": 21448478720,
+  "sha256": "f2eb89b4549ca91cbc7740d275b19b13210752d81f76fdeccce68ba78de5f86c"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/794-867.tar",
+  "size": 21177190400,
+  "sha256": "9b623e6650f1e25944604edb7e16b02a0341c32105e1f0d25544e940a0c1ac3a"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/868-940.tar",
+  "size": 21138903040,
+  "sha256": "81ccb5f9293fd381230555e2e4b09e5375283b77e72355c0f87eae96acd31817"
+ },
+ {
+  "path": "v1.0.0/食物拾取（面条）/FOURIER-GR2/941-1009.tar",
+  "size": 21240596480,
+  "sha256": "e564db75834dfb40b829ab3768db313263bf5890f342a09e29b0668637ed89ba"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/0-93.tar",
+  "size": 21285345280,
+  "sha256": "9866172e45328535198ac8d69e17eea1a70e87cf8c6831e0dc2175ab2a07eff3"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/1047-1162.tar",
+  "size": 21450219520,
+  "sha256": "2ce91d0128885fdd8e042330729749848bce5504a9ed3efbc99a2d8e9e4d057c"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/1163-1286.tar",
+  "size": 21427752960,
+  "sha256": "1a6974c5c5489355cb1e520e3fcdf89c5a4839c4c7f7034e7ba87dce8a773775"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/1287-1411.tar",
+  "size": 14347849728,
+  "sha256": "38ea479c703b362951a2c98dd6f1ca9272adcf6880ed1301330f5471ac82ab54"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/1412-1536.tar",
+  "size": 4947968,
+  "sha256": "2e995817ceb9b716f7eac4eed423082d5fb44cece6e07ebff8268b49dc19e274"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/1537-1661.tar",
+  "size": 21360148480,
+  "sha256": "e97870f315e69829925340f37f76360524ca02a4056e8e02667027c630e0e3c2"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/1662-1767.tar",
+  "size": 21358561280,
+  "sha256": "ece2418d6c8220b7bbe7793ec8d09dc4cfd4cec629db1d970304b267a2ed0046"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/1768-1869.tar",
+  "size": 21395978240,
+  "sha256": "cf3294fb24938675d4611bfc7ea99be7d07d170fe0d7cb30d4a3bb9e555883d3"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/1870-1976.tar",
+  "size": 21322526720,
+  "sha256": "4c651dc1ae876c9d0e045c948f372017792f6e6d95f0ead6cfca81860336cf38"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/193-287.tar",
+  "size": 21309347840,
+  "sha256": "c1885e34c476844c62f900c479b6b484c3fea7a2001024eb0bbe02e64da24c21"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/1977-2090.tar",
+  "size": 21357742080,
+  "sha256": "2337361ff898079c369d72469f53f2e6a9e397d0322f6fac7c396b2e442be006"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/2091-2213.tar",
+  "size": 21434429440,
+  "sha256": "80fed89931ce8fde7453ce157d34fec8014f608b917ed0bf25867c2550945eb5"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/2214-2361.tar",
+  "size": 21442816000,
+  "sha256": "d7660b73c9978b4cac91a0e3eea61eb1f29a04cfc5fd75c89f2c9c0a2da489f8"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/2362-2512.tar",
+  "size": 21460500480,
+  "sha256": "644bfee2871dbf36b95ddcac03357e42a78ad2b95e79feacf3c4292e6ef24bda"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/2513-2659.tar",
+  "size": 21367418880,
+  "sha256": "ec11f35b0e9428b8127369ca241fa203a7e51b162215e97eaad3da6ba1590f52"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/2660-2807.tar",
+  "size": 21385338880,
+  "sha256": "85730268009fd39ca99202d59ce33daec982a6740e89f48864b68df145d8190f"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/2808-2953.tar",
+  "size": 21352550400,
+  "sha256": "322339194fe6ca8c24fafe15f8beab0660eee9de92637ee38dafcb46ab4e67c0"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/288-389.tar",
+  "size": 21410037760,
+  "sha256": "2c459608f2dd3de78c4b41847f5e54d6a071abe146e16b83b0a1b69a3b8d11f5"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/2954-3099.tar",
+  "size": 21423605760,
+  "sha256": "02e3b154dda32c0015be6457c0e0f415fb28d3c2fd6fbf087be7ebe9008dab12"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/3100-3246.tar",
+  "size": 21349754880,
+  "sha256": "80558358ae99f649cb459cfd9155c7cea416717794027bdc47547afe97f97726"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/3247-3394.tar",
+  "size": 21256079360,
+  "sha256": "3340cbdde44b8bbb790ffd8a4f317a344c80330e0b31812a5fc880c3f8cb4c5b"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/3395-3544.tar",
+  "size": 21444075520,
+  "sha256": "9a2bb597ca3b5cb1956baaaabfddd36c1e3bac2f0713e78b2cc24744006fda8d"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/3545-3694.tar",
+  "size": 21394165760,
+  "sha256": "fbd698f28cfe078fbb8871a1d868cb9682e064cbd18b477c58b4b1253372369f"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/3695-3841.tar",
+  "size": 21443727360,
+  "sha256": "c123b8038b7e9084107a47dc5007c10ff12e18735b7e27a9d9d691b6a062980a"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/3842-3988.tar",
+  "size": 21400688640,
+  "sha256": "5fdacb450f93aae6f076f72e64f6edc535e328c9cdefa8cb8c5fc942757e40f6"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/390-506.tar",
+  "size": 21307013120,
+  "sha256": "200c092a8654a7f476a34ac3f45507c474bc73e2f900469de65e2614297bf073"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/507-617.tar",
+  "size": 21384468480,
+  "sha256": "0e2481bf3e347eee398b3aac3c6c85005d1d13238802b796667763203dd07b7b"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/618-721.tar",
+  "size": 21405184000,
+  "sha256": "ec80aabdb2a1dfda06448849ae954529c4b0def07c1451a3cb0efadc7a276a99"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/722-828.tar",
+  "size": 21369589760,
+  "sha256": "9e1328ee6fe64e6c40ad35123d17b67da1dfe13df0681cc5ab173386e39240ad"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/829-937.tar",
+  "size": 21171025920,
+  "sha256": "912938b20700c3f86e710a684846088e96ad0d4ce4b6c22ec397c5afb63a9227"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/938-1046.tar",
+  "size": 21420933120,
+  "sha256": "c0f93c973336ee773ec98d258cf27b82caa33bffcd316de508ed3943bb027dd9"
+ },
+ {
+  "path": "v1.0.0/食物拾取（辣椒）/FOURIER-GR2/94-192.tar",
+  "size": 21296128000,
+  "sha256": "e97f05bd0f44fa9e221ac66e3e4bb875705374b7029bee647d8bd0101c1e872d"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/0-49.tar",
+  "size": 21186385920,
+  "sha256": "5a2003a964cde745d9e8329c298f27e70ba679cc33ede7fceaedc70115635077"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/1024-1109.tar",
+  "size": 21263523840,
+  "sha256": "99e3fb087abc337adb8c7b433a28ffb21ec4e811ff515aa4397a6761b7cfd8a9"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/1110-1196.tar",
+  "size": 21377249280,
+  "sha256": "aad6d240309080cba4be8708d03df3cbd2252765f87f35b1647d90ce9cb913e9"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/114-163.tar",
+  "size": 21206824960,
+  "sha256": "7c8a6c16a6256282d1e64c30f0a02d3d4e0913baccc79e21bf21ac0018988b73"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/1197-1271.tar",
+  "size": 21450076160,
+  "sha256": "f6f0f5d7a801c9cd498cb8b8f74ae711228f9fa6ea844f9ed03c1d1b70952fe6"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/1272-1362.tar",
+  "size": 21338132480,
+  "sha256": "d8086a226776069349a67a850ac9b19b59485dc6a9c3da418a55d7e8bb19a04d"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/1363-1452.tar",
+  "size": 21378017280,
+  "sha256": "2e82ed9fc98cf33921ade14704af6a134924aaf7b69c9a5bec2159861520d1a3"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/1453-1578.tar",
+  "size": 21440757760,
+  "sha256": "d54d788fb6b139ae92f33d67047207f37667d16beeb69ffe71623de1bbdfab0e"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/1579-1725.tar",
+  "size": 21334579200,
+  "sha256": "aabac422479c5b67b65bc144c08171d9f5632cc6e81663077b960bf34bf05d93"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/164-225.tar",
+  "size": 21220198400,
+  "sha256": "09cbd1646bd7e37aa6a56f7187a44c8820447ca69204a5d574fda7a4bfe312d2"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/1726-1872.tar",
+  "size": 21371002880,
+  "sha256": "472a4e5d14a20163d4939c0fee00b097a90f2b38b6f9b2d62160900a810699fd"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/1873-2021.tar",
+  "size": 21467054080,
+  "sha256": "1c54e9a44ebad0751d58432599d4c79435e6aa3b9163956e2a3a2cac209c2227"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/2022-2166.tar",
+  "size": 21466818560,
+  "sha256": "75f1fe984744a4f8eb2791276d6f69f1c4a43d4c96ebdda86d35a521fba083d4"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/226-284.tar",
+  "size": 21274091520,
+  "sha256": "88541b850e2f7806ce2142cbf4cc66beeacc6a19fb41e365337cf404f972318a"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/285-339.tar",
+  "size": 21311969280,
+  "sha256": "b9cea109ed5d572acab2ef8fa62c561546d055f4320e8772d43b3877691e12f5"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/340-405.tar",
+  "size": 21293168640,
+  "sha256": "b6d880f1fb032a4112dae5c00c5f55ef5d06eed646553a7cfcc752c8ddec3fa4"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/406-469.tar",
+  "size": 21414604800,
+  "sha256": "1581aedbe373464ec1c007ca75947c84fad14ffb00781e0f49acc47fc2a2b19a"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/470-538.tar",
+  "size": 21323069440,
+  "sha256": "3c97f1d26accc9ec60e26f2ac1c808122aad0c587bc038b519e142134eff00e7"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/50-113.tar",
+  "size": 21123409920,
+  "sha256": "8651167e1e533dd062e18a9d93744b79d0776586df73d9519b234fadcb1053c9"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/539-608.tar",
+  "size": 21267363840,
+  "sha256": "9e461f1915900a4f210b2aefe3dfbe8832ee75cda4e1e9e43aeee30ca0a18aa0"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/609-692.tar",
+  "size": 21328353280,
+  "sha256": "364bfd9f751f013d598483dd66d95467427d0c068f81769b30090b68854aedfc"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/693-766.tar",
+  "size": 21470586880,
+  "sha256": "f51e1edac8f307b94524c78fa24a320dc37b81bff5f104dd8bf1fe4a84fc35b8"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/767-851.tar",
+  "size": 21399511040,
+  "sha256": "9060f7a54c4f2467dd7394689ab2886986a163d548a96ee1402c6d68191bfb29"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/852-938.tar",
+  "size": 21316761600,
+  "sha256": "60f6386663d0ba25380459e05507a84992b05a53775902422b0eb1427d99a5db"
+ },
+ {
+  "path": "v1.0.0/食物拾取（鸡蛋）/FOURIER-GR2/939-1023.tar",
+  "size": 21306941440,
+  "sha256": "6a1228ad09c587717a4aa596fd79fc89e33b1e58ed840b58a0a4d3150735b0a8"
+ },
+ {
+  "path": "v1.0.0/人机交互_可乐/QINGLOONG/0-127.tar",
+  "size": 21314723840,
+  "sha256": "0248fc6ddebfdd459273571b1115ad380d97f07febd746da043545eec48374ab"
+ },
+ {
+  "path": "v1.0.0/人机交互_可乐/QINGLOONG/0-225.tar",
+  "size": 21417338880,
+  "sha256": "fe9cd4c109aaeef8dde193e8bb79511888fcf2a2a9bf04fa769f12bb00102c43"
+ },
+ {
+  "path": "v1.0.0/人机交互_可乐/QINGLOONG/128-243.tar",
+  "size": 21419366400,
+  "sha256": "4965922113b4e0b9210090016983ea44243ae9757ddc720d8bc627f5a2b25614"
+ },
+ {
+  "path": "v1.0.0/人机交互_可乐/QINGLOONG/226-392.tar",
+  "size": 21356697600,
+  "sha256": "898aaf2bb8ef2c33fef5f5d51db1df9c4aba380758cca4cc25e0ae561614b24f"
+ },
+ {
+  "path": "v1.0.0/人机交互_可乐/QINGLOONG/244-380.tar",
+  "size": 21402306560,
+  "sha256": "1b19873206b6fb83d90793c960b1b422d4c1ea1f97843658a21f164e0ac7d73e"
+ },
+ {
+  "path": "v1.0.0/人机交互_可乐/QINGLOONG/381-517.tar",
+  "size": 21453045760,
+  "sha256": "a32402b901d7d55c8622713b859addf92a3a0d9cd50cc603d724ee5eb8cbc65d"
+ },
+ {
+  "path": "v1.0.0/人机交互_可乐/QINGLOONG/518-748.tar",
+  "size": 21384192000,
+  "sha256": "33c8e57f5a7f8b83b781cd90f7d923e1ad5be0792dccb8ac8d4c0f816bb3a570"
+ },
+ {
+  "path": "v1.0.0/人机交互_小饼干/QINGLOONG/0-155.tar",
+  "size": 21418792960,
+  "sha256": "79b806145be60375850ea184058023bb69d880fdb5599afeb65d11e6c09d7fb9"
+ },
+ {
+  "path": "v1.0.0/人机交互_小饼干/QINGLOONG/156-320.tar",
+  "size": 21399449600,
+  "sha256": "aa355e3600a5c425e03ce9ceb7c2c9526cb5b1209cf4b275c8da9d0682b14b53"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/0-127.tar",
+  "size": 21414297600,
+  "sha256": "2bf5bbaf7e825aad84ffc2adc7e38caf61e48d106768004c0ee37b1d361fbdf0"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/1102-1221.tar",
+  "size": 21457295360,
+  "sha256": "60aa8de0a5f03b438df774b865f829304627cdced19905feb324f89372268817"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/1222-1338.tar",
+  "size": 21430947840,
+  "sha256": "e2fd4c8ea11bec2d845a6be8e0664af3c9534fa206f5e5efd171b1c62036c003"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/127-264.tar",
+  "size": 21456680960,
+  "sha256": "2249b0b72b6e1292160f597c84b3f3225635a42be3ebea0a25a417d739064768"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/1339-1450.tar",
+  "size": 21341102080,
+  "sha256": "7a88214e3928dfa90d4e4c3439c99a828b78b054e24e9f5684c8c1c862da96ca"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/1451-1571.tar",
+  "size": 21448816640,
+  "sha256": "30ba5638d6a8ee792c48cc5faf04dc8ae05a7135b96b01be9c556ca9e5d1c60c"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/1572-1700.tar",
+  "size": 21449994240,
+  "sha256": "3e0c4ad402c96ebbbcfbbfdcfc40937d9f2fb8c78bafe66475789472f6385b4e"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/1701-1828.tar",
+  "size": 21316167680,
+  "sha256": "aeca9b1303436c92cf6fc872ac565391829b61692ccc0720f333e3211114e384"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/1828-1957.tar",
+  "size": 21453424640,
+  "sha256": "9270a55a2335d657681592c3898e24330424b3d4ff07fb2c72ec031bc436474e"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/1958-2069.tar",
+  "size": 21257779200,
+  "sha256": "6fc987789d88bfa40673df8147d3c7a985310636732366466945648b5c68dde0"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/2070-2185.tar",
+  "size": 21328250880,
+  "sha256": "9c050282ccdbae6a10f6525486d99fa742e046c6d785504a1ce1c66c3aedd7b3"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/2186-2317.tar",
+  "size": 21409085440,
+  "sha256": "9fcd0a27e2aaf194b846179ee79b5d0d5a267b1444d721f5b7978f9378bba2b6"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/2318-2459.tar",
+  "size": 21450782720,
+  "sha256": "bc49f4212b50faf36f8268c28b3f3f4f349ec834052b9715c589d942cebf9993"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/2462-2592.tar",
+  "size": 21425049600,
+  "sha256": "e52febf820170608dcc010c94de7ffe671a4e7b9e752c57468cc5238eb00c28f"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/2593-2720.tar",
+  "size": 21402152960,
+  "sha256": "0606539a4ec1ab4c840b435ca81557c4912c4e3c5a9ca0782791c3361aacc661"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/265-394.tar",
+  "size": 21390202880,
+  "sha256": "c3e29232a81dde122373a8d30dccf36c46c84dbb05dbd82f6ec46628b5d9c251"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/2721-2854.tar",
+  "size": 21397063680,
+  "sha256": "3c99ab612e762c5262b62cbabb9b6d81a8482c5a796a99cbd430095c4f09ff9e"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/2855-2981.tar",
+  "size": 21339002880,
+  "sha256": "39a89582671374e4bce6151692d28ebc58b892ea226274fdf23d9bf5cfe6c84a"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/2982-3119.tar",
+  "size": 21401415680,
+  "sha256": "7f767f0064df430a2a33a6c939b4ebb155e4181947160d58133cc1c0a10f3985"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/3120-3257.tar",
+  "size": 21472829440,
+  "sha256": "9fc6f56e28ceab07d8eebd0ca61fdc4a8c1655a7c545ef1732d810ec48cafb1f"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/3258-3396.tar",
+  "size": 21371310080,
+  "sha256": "35a37403c1fddcba247ac36106ba88ceb3927903dae33df7c80c87601b5d71ac"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/3397-3524.tar",
+  "size": 21428930560,
+  "sha256": "7cf2d07afc873aedfc0d086981a43c7f095bacb8260ea6f33296609e49043e6d"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/3525-3653.tar",
+  "size": 21465856000,
+  "sha256": "e25b42587d1d04b17a392ac820be8e2663ff14ba4ca25daa882e6424fa2c9a21"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/3654-3777.tar",
+  "size": 21407334400,
+  "sha256": "1ad7b1bcbddc62a1cb1e72858f3ffed7ce94514d94800c68151b7678cf534df0"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/395-524.tar",
+  "size": 21334374400,
+  "sha256": "92919d907bf9407276fdae04808f6227b303ce98a2bb146e7a6d43e0a3d0d44e"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/525-648.tar",
+  "size": 21435801600,
+  "sha256": "9f608532da71ccd356a18773f326be218f03a358d1706c6c50f231ab58075a03"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/649-766.tar",
+  "size": 21406310400,
+  "sha256": "fd916fba2a9db34f2ef786fd61224fa2b7aadc5d84c3ba72fa0a0ce8af7c16b8"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/767-871.tar",
+  "size": 21195468800,
+  "sha256": "de0afbc20c9442fe5290588e15274f0d778cf25ce132e9a4614a28eaf29f22d0"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/872-982.tar",
+  "size": 21374187520,
+  "sha256": "324a2258c05b151a90399d2ef3ab09dbf135894adbdeb24ad120208e63e1bd8f"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（接）/FOURIER-GR2/983-1101.tar",
+  "size": 21420974080,
+  "sha256": "1359fe640ca811a0636ab1186b60dc8efe66b6c79cd69b7a93f2a78bddabd87b"
+ },
+ {
+  "path": "v1.0.0/倒水/QINGLOONG/0-57.tar",
+  "size": 21367828480,
+  "sha256": "11b7cc7d4c427a6541821b33a0d94a0bb2600713b2e12614e909eee9241ca048"
+ },
+ {
+  "path": "v1.0.0/倒水/QINGLOONG/143-232.tar",
+  "size": 21403320320,
+  "sha256": "f39dfc5a9fded24a5026f790c92006756e382fc2ec1bb0858d31a33da800a026"
+ },
+ {
+  "path": "v1.0.0/倒水/QINGLOONG/233-310.tar",
+  "size": 21107404800,
+  "sha256": "bfb6eb8744e443873444736c8755e4619f4a4f695b21527ed82349dc97d7f5d1"
+ },
+ {
+  "path": "v1.0.0/倒水/QINGLOONG/311-367.tar",
+  "size": 21212200960,
+  "sha256": "7a4ff1d5745f22bf541541c145c4960213c79e3d63f6f7733de13052d17a407b"
+ },
+ {
+  "path": "v1.0.0/倒水/QINGLOONG/58-142.tar",
+  "size": 21253396480,
+  "sha256": "e2112af86b2cd8ba266d103f0f51fb1aa8e55372e9b29eaba92bea1c3e9269aa"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/0-60.tar",
+  "size": 21312747520,
+  "sha256": "5bc4052473406e3a9ce6079187b347160512ee850e7c9319df44a0379d1021af"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/1025-1092.tar",
+  "size": 21436282880,
+  "sha256": "cf9475a52672c0698f575e3c103bbed19e4c772112244d61a436693e2a0b797a"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/1093-1168.tar",
+  "size": 21419888640,
+  "sha256": "d236d09a0eac254d1d14a35aa2173fce2881325917c0c362eafb43088ba5c64e"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/1169-1267.tar",
+  "size": 21303224320,
+  "sha256": "705b43be98967288dd3aa552f64b0809f1f6f1c65d42453082001226a69370e8"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/122-182.tar",
+  "size": 21404508160,
+  "sha256": "7fdde943fa4802ee2dcd80812b09319933123aa2f65b5edc1c70e853c156cf2d"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/1268-1357.tar",
+  "size": 21193021440,
+  "sha256": "0b3461eafdc8199077939148c1ff06ec29d73f164514854d164163d5a1b62a06"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/1358-1447.tar",
+  "size": 21204377600,
+  "sha256": "7d3f23736475eedad9ad180eec12bf825d9d4330fa56e3418c50df09f7d30440"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/1448-1539.tar",
+  "size": 21406617600,
+  "sha256": "ff9476e836192b5f27b839482db0c93af57e0dc0b1bf9f2d4f00c79a64814a47"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/1540-1636.tar",
+  "size": 21451530240,
+  "sha256": "4add132013fa47271b7f5ad4d70deddb834a8af1537d17d5bcf670bca996bc2b"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/1637-1733.tar",
+  "size": 21463644160,
+  "sha256": "2d54a25d8f027795f4d7805e00aa33bfcf992d0140b696301c57968445ab4db8"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/1734-1821.tar",
+  "size": 21379143680,
+  "sha256": "1da30147d5061119ffa9274f76af2f846f771779997a16f70aa0a11d1f821b68"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/1822-1912.tar",
+  "size": 21324615680,
+  "sha256": "facb7693022bad184fdec8bb2eba8fcf7e3b44c57e15303683b26e0b5570459c"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/183-256.tar",
+  "size": 21302128640,
+  "sha256": "4fd1fac4435467c994a5bd62a2696d2b44209db4084c49abff1ef9d95fff6e29"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/1913-1992.tar",
+  "size": 21235015680,
+  "sha256": "c19638243c06d224c582549c27433747326e0614a49337de5b662e0c86274d73"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/1993-2072.tar",
+  "size": 21262981120,
+  "sha256": "f12d40e7dd88ec9b7c05408bd8ba3fdb93d5c1981a25a47f11de3b31f77c8177"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/2073-2149.tar",
+  "size": 21101824000,
+  "sha256": "34c68d305b45693b10355e66b71da7643e18d76c070836830b4c919f524ce914"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/2150-2225.tar",
+  "size": 21452810240,
+  "sha256": "f35e7214d42a2ec9a24b770ad3d2e48db5c6ddf7ac460bc607b9c6126f2e51bc"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/2226-2308.tar",
+  "size": 21220331520,
+  "sha256": "c8c37b10c215fbf76e4afb55ca31d9f0084e5b8cf5c28e3445ada1cc73e12afe"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/2309-2394.tar",
+  "size": 21426257920,
+  "sha256": "ef04370781539b8aa2690f883868c2058f013ecfb5f43af01d8d93b59f4cc014"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/2395-2481.tar",
+  "size": 21301012480,
+  "sha256": "f2db6d82f3cad0e2904579473273cec3da07fd05dba0d1b70cdc8fa0fd4b37f1"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/2482-2563.tar",
+  "size": 21416437760,
+  "sha256": "d12742196cb161e926f7f4d551439d3abba636e5feb0865850139d7d6bd1359f"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/2564-2642.tar",
+  "size": 21426616320,
+  "sha256": "87cf7a69e40f52de7a8f088b5dcb442462aea0d17259b0fab2d096afe18924b5"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/257-339.tar",
+  "size": 21317478400,
+  "sha256": "ece6c9bf758fcbdcbde84a724504b40c85f158ef78fc5749d24bd2f6de388992"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/340-422.tar",
+  "size": 21445242880,
+  "sha256": "0b8e19b76e0bc899ebc64b48628189fe8a6caf18ff280496041e07bf9dbb7204"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/423-503.tar",
+  "size": 21280409600,
+  "sha256": "021e026e456e8dfe26893cb4481edafb252725baacf490f9a9436ba064b946f1"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/504-585.tar",
+  "size": 21285027840,
+  "sha256": "5bf32bab039e85f0820a673b95fe84def9451a4b29d47657c11c8e4ac898e70a"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/586-666.tar",
+  "size": 21231646720,
+  "sha256": "2cc63577227ae00856bbf8e0463d9aad5266b1022f73dec7567b3d2159cc8c4c"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/61-121.tar",
+  "size": 21375989760,
+  "sha256": "97d0d327a03213b4b3815bf13cbf6d1b630d4d17be1da7efad3cfeef9b10190b"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/667-749.tar",
+  "size": 21271121920,
+  "sha256": "0a24c5913fe6d3b47a71f221774a254af519f8e39ea5391e96ec408021a95226"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/750-831.tar",
+  "size": 21296783360,
+  "sha256": "8d444aaf7907f5873a5b82fa49dc418597a94b114ec94d56560b5b776a16a499"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/832-889.tar",
+  "size": 21285365760,
+  "sha256": "133280b5f28be1a2de43bb74027f139f998a6280caf935dbc816777a945dc057"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/890-958.tar",
+  "size": 21428449280,
+  "sha256": "3392a6a544e9c708d4c50b2bc108af6d155c66ee9354aacfa7143e6a742392ff"
+ },
+ {
+  "path": "v1.0.0/玩具整理/FOURIER-GR2/959-1024.tar",
+  "size": 21468405760,
+  "sha256": "bab3cfc63d9a0c858aa160362f3c3d1e0b1adc96fb610bc09e46f12cf23c0aa3"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/0-67.tar",
+  "size": 21350297600,
+  "sha256": "faa8a083325934e2dd715422680085c93b5f414abf6f3110668d6ee435a9fbca"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/1062-1131.tar",
+  "size": 21468825600,
+  "sha256": "0f446f85689664d7fb098accf6ce1309ac7b1807721288fa9f9dc896f5999016"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/1132-1201.tar",
+  "size": 21454100480,
+  "sha256": "b923c58c60024b24cb12b31b06bb02951b9be5b4dc459f2d3af16672ce642a4a"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/1202-1272.tar",
+  "size": 21333647360,
+  "sha256": "cf531c0ce50ad7c4642badebcfc5ae6475687607bcde5890a33ea9d9f1f54f91"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/1273-1340.tar",
+  "size": 21341624320,
+  "sha256": "d13462c52ccc32fabfb0736e279e3785a04ed35253144f881bff7de8f6c53636"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/1341-1411.tar",
+  "size": 21366446080,
+  "sha256": "40b732b233dd163456a55d86e992c8fda57b21c86d2fc120720662e427057a8b"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/138-207.tar",
+  "size": 21303408640,
+  "sha256": "e5e87f0a069de5959db15d2b607cb3a17caf15e84260f4d7263d46e6cc7ef9aa"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/1412-1478.tar",
+  "size": 21234667520,
+  "sha256": "a81235cfcb7160bfc7dbb5e3d298641e474c71e82bf1cf81abdcaa1e3d4a3581"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/1479-1549.tar",
+  "size": 21315461120,
+  "sha256": "23bffd4425e38152c438e772f0e4e713b7a201835db1e6eaee765593a6f1f0ac"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/1550-1620.tar",
+  "size": 21298933760,
+  "sha256": "585057646430fb44408b45906e9f65e05f6b45d2665bdcfb8ef0558e1ec81d34"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/1621-1690.tar",
+  "size": 21412976640,
+  "sha256": "4793f1fea779cdffc16e17d4fbee2627b7552c72812193c59092374402301814"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/1691-1763.tar",
+  "size": 21367418880,
+  "sha256": "ada73ac7a8c70e9eaad73996f5529b7ec5ff8c78d77ced35bf40aaa77e736119"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/1764-1832.tar",
+  "size": 21402603520,
+  "sha256": "8f58444deee1c0b26c3478af3eee22b4682c4704f4958a94bc647e01b025d046"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/1833-1901.tar",
+  "size": 21392896000,
+  "sha256": "04be733790dfe28fec30d647610c22293301fe119d7b1cc9d6471ec1cbf77de6"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/1902-1968.tar",
+  "size": 21004974080,
+  "sha256": "2eca848a4e7398f9111e40a26cfe149d6430c0c719091fdd3c8100866ba8dd60"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/208-282.tar",
+  "size": 21446922240,
+  "sha256": "fdb08751ee4fb3b8fce79b400f07f5b84123899689ea50c9215535bb7b87c0a7"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/283-353.tar",
+  "size": 21254748160,
+  "sha256": "5d03994f93ad0c079a6ac52e1984bb4f94e1386ec942f70572f8e267e92fd83a"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/354-421.tar",
+  "size": 21447690240,
+  "sha256": "39e884fe8f69cee007af49312e7ca3e9962f14dde394ec5dc8eb1df087d06cfa"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/422-492.tar",
+  "size": 21093765120,
+  "sha256": "f1d39c436ff53f994dab7d3e47195948ec8cb89db756e9b9dafcafe8b1736af3"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/493-565.tar",
+  "size": 21326428160,
+  "sha256": "00b3ea68310c87d3deb9c35d58001f7f3132765b5d35d28381dd73c9bd672b1c"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/566-634.tar",
+  "size": 21245020160,
+  "sha256": "0650cc8db3c8c38b8d1ceed2549ed0c3f160ff9a5712dc41a8a983fa3050dea1"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/635-707.tar",
+  "size": 21163366400,
+  "sha256": "6bdc032266cc689d61747a569ec1373a793f3bc8732295694f20eb8b1c740f19"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/68-137.tar",
+  "size": 21392824320,
+  "sha256": "a41fa0d50e7446c597e1f57b16be24636c725f60637f6c1cc2ccb3c558141f5a"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/708-777.tar",
+  "size": 21449748480,
+  "sha256": "6a9f64c8cf5897ed658ec92ef56cedac270676d5c305a939c3c9b7f2e5141d5a"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/778-849.tar",
+  "size": 21340078080,
+  "sha256": "4deb92429b2ea075167d3aab1ad32127566212668dd7867a57005db8d34d0bea"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/850-920.tar",
+  "size": 21268817920,
+  "sha256": "99c0d03ff6fccffdeb2bdb5192cc7ce90c7126d64402fa8109d647c6d7654dc0"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/921-993.tar",
+  "size": 21466501120,
+  "sha256": "d18308644ab3594536bdc482d8e9b6a176ca0429b08ac0986e7069b9779a7bd1"
+ },
+ {
+  "path": "v1.0.0/益智积木游戏（单个）/ZY-A2D/994-1061.tar",
+  "size": 21095495680,
+  "sha256": "d6b2d57379c53cdb54f6010b402d54e85ed66aba13d5c5672f1fe18e95e69ee8"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/0-87.tar",
+  "size": 21363517440,
+  "sha256": "b0007e587d917205e4bbc886b9a942a30d2f6724aaf1ca35b86a5468ad251963"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/1104-1207.tar",
+  "size": 21368985600,
+  "sha256": "ac4106967bf3bd6136a5ad6119c477d8060f4e51ac67f9280a2ba0a973fa8bb0"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/1208-1300.tar",
+  "size": 21277665280,
+  "sha256": "80ef4dbfc4a93ae15150b4247851b2d6d499bd5870f239e382749a9bec9e76c5"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/1301-1400.tar",
+  "size": 21241006080,
+  "sha256": "903f715897503083b15f24d69cd63254ff1decf8826847c043e5399f7d906d80"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/1401-1507.tar",
+  "size": 21291632640,
+  "sha256": "1b2f23a712c5bcb8a9a0ac16ad06047936db3626cf8d97259fcb0c6e9aa95373"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/1508-1616.tar",
+  "size": 21387048960,
+  "sha256": "be8e8a2432f8e8f4d265fa7e5493d1327bc3aa1ddc40954d886a0e6264668747"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/1617-1720.tar",
+  "size": 21325496320,
+  "sha256": "8bc9e11ece71e990d6b2b69e85da0a508f6a4fde5d1d97a794227bf2fd7a0be0"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/172-258.tar",
+  "size": 21093550080,
+  "sha256": "cb08e41b810a50abcd4ec1b07020a0ef38784be5104245677fde03432bc1411c"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/1721-1831.tar",
+  "size": 21354772480,
+  "sha256": "cd6c7aa4ad3877b451786dd4000fe1dab756d8f956ca5a7b5bdc39fcee1c5b86"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/1832-1956.tar",
+  "size": 21367265280,
+  "sha256": "f5a3d76fee7368d20c36456049c2a7348b68ad33976a8f38b3f698c4da4e816b"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/1957-2078.tar",
+  "size": 21464074240,
+  "sha256": "7c2f7bea133262715d714a1b6259723ecce7b2423b7e710c14e07ec2067802ab"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/2079-2192.tar",
+  "size": 21306562560,
+  "sha256": "c1465d4d4a73ff00747db23d817fd030d7ead11f001e35dadd6bb546a53af193"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/2193-2308.tar",
+  "size": 21402818560,
+  "sha256": "f3648fce11f058162f6c408cfa09e9d68b6927aae4f958edf177d5d9d8bfc260"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/2309-2421.tar",
+  "size": 21388646400,
+  "sha256": "b413e19ff0a6eafdee93926a831474d73801ad12c048acb2112773925081bcbc"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/2422-2519.tar",
+  "size": 21168578560,
+  "sha256": "e7cf99e622363d78b6235af92af8e92fa65500b47912301c73dc801fc5cf8ec6"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/2520-2625.tar",
+  "size": 21464954880,
+  "sha256": "a2203a262e2fb8449769119cbc70d4f1498783d171c718b9b2ed338d267dee02"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/259-344.tar",
+  "size": 21407610880,
+  "sha256": "fababc6d5b23a432dd97b60887ba84f8d19bc4a65a97269af22ca24e6a8b4eb4"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/2626-2729.tar",
+  "size": 21292236800,
+  "sha256": "a65c9d0a8d3b63f3dbf0eede6272aee28c449e9850bf2f7c064054e10acc9dd6"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/2730-2829.tar",
+  "size": 21350154240,
+  "sha256": "079c4623d4cee6624307f9d90b9a3dd2aab80960fe572c6ab86b638e486f28aa"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/2830-2942.tar",
+  "size": 21346969600,
+  "sha256": "257f8748f3e7680f455bb1d20e2a78d03cb6b9a79a1367502e3e21eb8ffdaa38"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/2943-3060.tar",
+  "size": 21431173120,
+  "sha256": "fd9426a6e30c0f2dcf4d7cc2e794ebc470beba69ce5a146bb177374b741bc49f"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/345-436.tar",
+  "size": 21326581760,
+  "sha256": "2d365a7e6ce436306dc128160af042fd0b72ae74521581b30917047b3409155a"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/437-526.tar",
+  "size": 21319454720,
+  "sha256": "57c08306899efabc615d61143933b76280446c4f46776fc30c4b0d01ced584b5"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/527-640.tar",
+  "size": 21357240320,
+  "sha256": "8da513d1b61a2847906e677df4f96978df27b3dd72f01ba0304a551d509ef97b"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/641-756.tar",
+  "size": 21381304320,
+  "sha256": "0e69df71bf4cf4738cdaa02d0825b5e9f15ce2a4fb3fcc24e3e1ca8c0d4353d4"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/757-871.tar",
+  "size": 21364746240,
+  "sha256": "ebad1e2a8fba37a7134643a47ca9ec68ad23ee7c58d488ba6ea9b4a1a3a4de69"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/872-987.tar",
+  "size": 21360568320,
+  "sha256": "52ca5c93589fe3341ffae3a883b61e8e66053f272d9cf9a56e80bfa2b86d44b7"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/88-171.tar",
+  "size": 21301227520,
+  "sha256": "cd0b6634f6643e9cc9b9ca24159b4a3f92c2a9f0e9b22bf6777e52f087c4017b"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（接）/FOURIER-GR2/988-1103.tar",
+  "size": 21399029760,
+  "sha256": "212ebca5f0018d5d19f113e966622aa785fdf89bd46c0ea026b9488f262eea3c"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/0-51.tar",
+  "size": 21166858240,
+  "sha256": "c453ccc82ee0ef052e9e29a29f8977e0612ba7c11319e9435d4a7b7adf72a30d"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/105-157.tar",
+  "size": 21205012480,
+  "sha256": "00e108c34184563b09a6a8f1bebe6647bd7245d373c02817fdb5c525b99c88de"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/1550-1604.tar",
+  "size": 21197619200,
+  "sha256": "9132c9acda9dd08638b798d0460a552de536e809157ac8066dcc21f15ffd833d"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/158-210.tar",
+  "size": 21236305920,
+  "sha256": "76e0211f46d71e5831bd370b7a2f517655145e70fc6a9607f282917d4cd3315f"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/1605-1660.tar",
+  "size": 21371504640,
+  "sha256": "2de3266d6bb0d25a67bec77f4277ecab5dba8a0e129f6df9cd748c7c9c4259dc"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/1661-1715.tar",
+  "size": 21096693760,
+  "sha256": "75bfe6f0a7e8fa718efbd5a6f837ed02a907ebf18c3bcadebd9d270b191318ce"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/1716-1772.tar",
+  "size": 21420410880,
+  "sha256": "22900b25e2bc2f608686f31872abaa05508cfb2f619b4bb52cf4c0dd36a6b765"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/1773-1826.tar",
+  "size": 21203988480,
+  "sha256": "d1353f029aa26bdbcfd1be5a390e543487aea3d9305347bc3eaa6d8cb3a8fe88"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/211-262.tar",
+  "size": 21358479360,
+  "sha256": "1ce45083d7e496b914a67764043750d52b7ce4677d8509eea9f96edae5f22f29"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/263-316.tar",
+  "size": 21428387840,
+  "sha256": "7cd3ff5efe05e90c31f87d4e60fff974e1e44c8a393181906ff3a797bb2e870a"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/317-369.tar",
+  "size": 21145139200,
+  "sha256": "2f6ebae650d284dc1b7fbf43e46c98f0eb270c76308fa009fe0308df06b22c69"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/370-421.tar",
+  "size": 21436211200,
+  "sha256": "83220db32062b6a701ba7f1d64da542375a13bba2f2e457871a28405476c668f"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/422-474.tar",
+  "size": 21335398400,
+  "sha256": "024d61b751deb00670d079646c769e83785a6172d5b09eae8c25424fce0f9a4f"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/475-530.tar",
+  "size": 21151498240,
+  "sha256": "eb411c1346b5f3aa657922aec2642b62d876cd953bd2bf32a523580847573902"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/52-104.tar",
+  "size": 21393111040,
+  "sha256": "f008d11350ad4476b789c784245150d36e21446fce5788a0a2027f94c72621de"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/531-585.tar",
+  "size": 21198704640,
+  "sha256": "1b0e008d004d9da9b29e5cecaeb8ec780c696808ad5ba14d2e219b51eef4084b"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/586-644.tar",
+  "size": 21452441600,
+  "sha256": "98ffe9d8a119020186d8b35e2437a4ae5809a317f96d585d81c2553c2823ea98"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/645-701.tar",
+  "size": 21115801600,
+  "sha256": "718e5626e44cdd250ed6b41436df38b3aeacc98b0aec5e98d22293920dea3eb3"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/702-757.tar",
+  "size": 21217884160,
+  "sha256": "4115b5dd7a633ba8f02230d53ed01d9f3944aac6e82d7500a506a9fac4969450"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/758-815.tar",
+  "size": 21186856960,
+  "sha256": "cda53cd090d09923362c287b79214c083fa904846068997b8d7eaa932f141222"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/816-871.tar",
+  "size": 21216624640,
+  "sha256": "5318bb98273608060eae555a139e3f9f54a85ce213c20ad1584232836e9c23cc"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/872-927.tar",
+  "size": 21369692160,
+  "sha256": "3d4f6ed804227db9b423e54b97dc0c526d81f48f94a3e0cdd3978fd221c63b82"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/928-984.tar",
+  "size": 21401692160,
+  "sha256": "1a35e1593c30957f59051d558512c242cce7dd03e120c5fc702506dd3e744891"
+ },
+ {
+  "path": "v1.0.0/物品分类/ZY-A2D/985-1042.tar",
+  "size": 21432995840,
+  "sha256": "426d0ef98ed21aef11d3c70d497dde2d24d137e0811e858c624fe2b58900cf76"
+ },
+ {
+  "path": "v1.0.0/插花/QINGLOONG/0-52.tar",
+  "size": 21144545280,
+  "sha256": "adc0344e1fb6192802333687beeb4ef3086fb8d30c2a658ca34a17c88cf6e509"
+ },
+ {
+  "path": "v1.0.0/插花/QINGLOONG/114-182.tar",
+  "size": 21403781120,
+  "sha256": "f31370260ae63fcb0d94773691631c5dc369214577b0d8137aebe99f14052e67"
+ },
+ {
+  "path": "v1.0.0/插花/QINGLOONG/183-253.tar",
+  "size": 21322403840,
+  "sha256": "fc7dd36595ee73d51a85c556d5f540a623dbcd88ab86d74b8b0d26621e3fc7f8"
+ },
+ {
+  "path": "v1.0.0/插花/QINGLOONG/254-338.tar",
+  "size": 21270804480,
+  "sha256": "20f9b4322e9108084add2df067e634a45eff4415455a80a146a1408fb6c2d065"
+ },
+ {
+  "path": "v1.0.0/插花/QINGLOONG/339-421.tar",
+  "size": 21269575680,
+  "sha256": "b23fd9056de7d3eeb012173873ef4b0c5d3972dd7ab99a343a75f8ff1cf23e86"
+ },
+ {
+  "path": "v1.0.0/插花/QINGLOONG/422-505.tar",
+  "size": 21331527680,
+  "sha256": "2400157cf45f1b2f913c6e05c02c2e6d8c4c20453ec560bc8b8463514d83eb61"
+ },
+ {
+  "path": "v1.0.0/插花/QINGLOONG/506-570.tar",
+  "size": 21232834560,
+  "sha256": "ed274e82cd98be34393a4f2d59a8617c612f58e6109b21405dfa438a7a3d43f4"
+ },
+ {
+  "path": "v1.0.0/插花/QINGLOONG/53-113.tar",
+  "size": 21275043840,
+  "sha256": "1f828929c3198aae71ac8215bc5700c1959e0c7215bda3e5ca381e5e6614668d"
+ },
+ {
+  "path": "v1.0.0/插花/QINGLOONG/571-652.tar",
+  "size": 21388728320,
+  "sha256": "966f35050b78431499bb482da4f25f562168534727d60959e74e6c7f499d120f"
+ },
+ {
+  "path": "v1.0.0/插花/QINGLOONG/653-731.tar",
+  "size": 21249239040,
+  "sha256": "201dbf1d9ad56d75737181645c015e1b78661085c0ce2015a8b8e5a7f1bf65f2"
+ },
+ {
+  "path": "v1.0.0/插花/QINGLOONG/732-810.tar",
+  "size": 21205442560,
+  "sha256": "d0ab068cc19280e936b4c2c5b0a77cac617d103d92f2d0b74e004c30f593a77c"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/0-31.tar",
+  "size": 21082634240,
+  "sha256": "35ff2fcc63c351c749201f90e638118ca41f6cd801cc706def936e2410ac3274"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/0-46.tar",
+  "size": 21135605760,
+  "sha256": "ee5d81f962011b8c26adad8dbd2b96b6188de6e9849bc5f425c32b073ae77fae"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/1032-1298.tar",
+  "size": 21412014080,
+  "sha256": "ed9cf77ba526067241423617d30797da4bcdee64dc69e5606109a1daabfabc97"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/113-151.tar",
+  "size": 21252638720,
+  "sha256": "c2ac473d18eee5660c51fc0de2564ab67cd331f7000a0544a4966cd06f529aba"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/1299-1354.tar",
+  "size": 21386854400,
+  "sha256": "8cb22dfebbb374e90920aa8ab11f0ed496a9cde09e67359b75632c4c396f97f1"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/1355-1394.tar",
+  "size": 20981401600,
+  "sha256": "c6c42ac8f18f157fb59d03341987c58f77d6dabb1ef1285f54f80ee963f81f85"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/1395-1438.tar",
+  "size": 21199206400,
+  "sha256": "881474ad627d3e187e2ff7f7be12765b37307513e9f9e9695fe2c85a83f4fb35"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/152-193.tar",
+  "size": 21212364800,
+  "sha256": "431e862d734c468a74d62652cee7408ddc95c78f66f7b4812f5cf012d16b1925"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/194-235.tar",
+  "size": 21063208960,
+  "sha256": "dfb8eaad6f74120e1600bbbde36ddd6ad691a43f299b241e3b4e1291de3effc6"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/236-278.tar",
+  "size": 21079900160,
+  "sha256": "2f57f58d78d73269512ab9c2103ab75aedf7348bca48ffa909a02a62e38bfbf0"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/279-316.tar",
+  "size": 15576707072,
+  "sha256": "8fb43922f8b41abb9867edba519be70b291aa45bbec700d637a1174689701b52"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/32-72.tar",
+  "size": 21365667840,
+  "sha256": "646d6a16356e55a42f1e4f11dd4c79126e50efd0413a8770be2f717d8a4f423a"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/689-726.tar",
+  "size": 21019535360,
+  "sha256": "dbcfcb1a5f346c3fb60d30b89f82fca458f8cf81b6befd8c307f21c49eaf151a"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/727-764.tar",
+  "size": 21056819200,
+  "sha256": "05e1588a9eddd430446eb0e25d2e25960a7d73744369ef9f8cff2e6be1c8f2b3"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/73-112.tar",
+  "size": 20885514240,
+  "sha256": "33c915c6e54626754917b17f53d5cac0d29f38eb6896167ee8aeca84f847980a"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/765-806.tar",
+  "size": 21086525440,
+  "sha256": "26d6b149e418df1e37dca8a76e0a01e341d4991219c5ec44a93f1e3064b515d0"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/807-849.tar",
+  "size": 21182289920,
+  "sha256": "7ef1189b29cd6d19b218ca22850a311b13e23ae482119cbb10d1761f9baf8a7a"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/850-893.tar",
+  "size": 21028485120,
+  "sha256": "39479523b8ba693fffabf51c530bf52d43cc2636e8b80b615b30b7b136e3f85d"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/894-938.tar",
+  "size": 21253519360,
+  "sha256": "c5e05fbfd6a56014cf4b357044b9498cff7c6fba2b0b4e11dd4414257bf695a8"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/939-984.tar",
+  "size": 21051576320,
+  "sha256": "d14da36ab3d7c02eae175617f26a5270ffb86b669854a4048a8a7bd5fc8a04d0"
+ },
+ {
+  "path": "v1.0.0/餐盘垃圾分类/QINGLOONG/985-1031.tar",
+  "size": 21416407040,
+  "sha256": "234abebb297247f881b1f15d67a5783b61583d6cf6bf9ddde739be26240c553f"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/0-61.tar",
+  "size": 21407610880,
+  "sha256": "8bfbccaf4b85bb4abad139b75c8b027b09a44e21d876ae592319871cb6728cab"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/0-92.tar",
+  "size": 21439518720,
+  "sha256": "787dd0e632d1d641a525d25e879988072c1448bf2484ad249a7bf34dbfcefa3a"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1018-1066.tar",
+  "size": 21461760000,
+  "sha256": "1fea1d72fc3d1de95e76f3409eb1af80fbabb8d9c9f9bb471326de0e501aeca9"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1067-1131.tar",
+  "size": 21309388800,
+  "sha256": "e4e14213ede9f97478a33b3154c5fdfa251c06f1a58a23de14d223563a72ee9f"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1132-1203.tar",
+  "size": 21185966080,
+  "sha256": "05956c83d3d986e164c2f386253448a18add9cdea7630e36842468d4dffcef5a"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1204-1279.tar",
+  "size": 21348659200,
+  "sha256": "ef2d42e2ef04f0b84228c117b17d78700cee455de049d47ac914a09417c038a4"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/122-180.tar",
+  "size": 21078241280,
+  "sha256": "d14a44a8fe976462a0cb5616fce989c40713c84b83d44e57084f7d4b0bda48ea"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1280-1356.tar",
+  "size": 21289697280,
+  "sha256": "1f5cd3ab1ed9d497219f13fdc148466e15fc2b966e7cae61262c47c922dae8aa"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1357-1437.tar",
+  "size": 21470935040,
+  "sha256": "0ac939b163cb3918fb122b1998a602e152d363379625ec43d78d6ad362001985"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1438-1518.tar",
+  "size": 21350717440,
+  "sha256": "377b35900ca4692d897afee854915edfdb1dfcf1f6a2697679f723d2a6e35bec"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1519-1596.tar",
+  "size": 21381632000,
+  "sha256": "9f789153f086c7b25e378240e6974e11f82250a9cd093e842c8adffa2ee2cda6"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1597-1668.tar",
+  "size": 21407549440,
+  "sha256": "c645d0e2aa5a32c6a1bb68d0547a86c39cafae1e940901933ecb4fe055106e97"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1669-1742.tar",
+  "size": 21222164480,
+  "sha256": "7ee25ba9d91f63fdc0fd0e3c4b11364f1c5bd0eff360b8dede70987f6b7ceca2"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1743-1819.tar",
+  "size": 21197137920,
+  "sha256": "f68271b1593921a25a63320033a719f6d32c8e5b510956c3c14d565aca3f5b14"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/181-238.tar",
+  "size": 21107343360,
+  "sha256": "5a70e99a57fbd3353cff8ae3f5b1782418e7684fe6ce9d69d3d3c70820bdc97a"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1820-1899.tar",
+  "size": 21411840000,
+  "sha256": "98d125032dd5ba60356c1efdd87d8608f77851a83061cfcccbc8f7fddbc7b692"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1900-1984.tar",
+  "size": 21465446400,
+  "sha256": "15ee74f5d224c57e7e4378a090bac1fb68319bd94ea6f9e37acbe18d8f91c05e"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/1985-2070.tar",
+  "size": 21464616960,
+  "sha256": "daf547c7b4b9d22be4dd94e67c58a4b6a63064f98b0c2aa97dbf1fdde39c5796"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/2071-2164.tar",
+  "size": 21265039360,
+  "sha256": "19b9f12a5c489e7e5cf4821fc254b671d16e64130002a353b51530f3e89a2f7d"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/2165-2262.tar",
+  "size": 21258598400,
+  "sha256": "124b066485d68d93fdb0a082ec1afc5b5c01f510efe1a1bbe8834366550768e0"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/2263-2363.tar",
+  "size": 21426452480,
+  "sha256": "899d4201a841b7c0c25969aebd40b63137f2159e5db15c055812d204818a58ee"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/2364-2460.tar",
+  "size": 21242767360,
+  "sha256": "3f27167def19ff358fea4e3cd7155b3c0618f5ca77522aa578d08f4bd2793f69"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/239-296.tar",
+  "size": 21069086720,
+  "sha256": "7a30ad3de67eec2790bf5934d79b0a9cc5fa07eb676dd472690a08528d43c8e7"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/2461-2552.tar",
+  "size": 21406074880,
+  "sha256": "e5dae31c48998a74e86e3053160df4bacd5c35c3db80fd5de0b2547b3200ade8"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/2553-2647.tar",
+  "size": 21297950720,
+  "sha256": "4bf0b4b5d435771dacde1aaaefa20c6c9defd3bf01b38a5c5ae109ad1d266897"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/2648-2732.tar",
+  "size": 21380096000,
+  "sha256": "128ccab03d86f385f53a24f9699a15d56968533a798407f9bb18c5a2fc6b5723"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/297-360.tar",
+  "size": 21232179200,
+  "sha256": "76501ba3da75dba067c6ad06f6d5716fd652dfbedbc7df0eaefbdfa3df59ad06"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/361-415.tar",
+  "size": 21328916480,
+  "sha256": "b0dd86f917f9e1b68b3f85d71d01b6292d602c82273fb1b8254b7167e068feb0"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/416-477.tar",
+  "size": 21082460160,
+  "sha256": "f179711f7fa4c53d6af4e45d9669efb55d34c4f4d77588b6419bddf360704586"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/478-543.tar",
+  "size": 21260574720,
+  "sha256": "37545e22ccc1dc5d17f3b5615c1343404ef2a6894e7ebc021d109696ad60e6a9"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/544-613.tar",
+  "size": 21279385600,
+  "sha256": "57b85f822e1166e3e82bd34ff8213839f16d985e7d40e8a0a0e9c8f4f7439aa7"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/614-672.tar",
+  "size": 21254696960,
+  "sha256": "fd81d3ea3197a452365a14b8f02bf68a78274c1b608ec6c33aa65877b05c78b5"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/62-121.tar",
+  "size": 21379225600,
+  "sha256": "d022b17312799cddae60b20b8a99b2143084c4814b72595f4fdfbbc81a1e28dc"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/673-737.tar",
+  "size": 21249423360,
+  "sha256": "850ebcb1316c39d80061dc7e8f50a0795bcade142df598f8d80e04d2ff70dfda"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/738-794.tar",
+  "size": 21445539840,
+  "sha256": "55a63dd7dc373962cb4a829f26ff11e69b49b05c4b7f6aabde835837677b5f13"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/795-847.tar",
+  "size": 21201162240,
+  "sha256": "502f51e1d53692b034c013c3a825de0e7ce2a2dae974c804b73d43406e03aef7"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/848-901.tar",
+  "size": 20822958080,
+  "sha256": "5879ac38f028572a90e3fe6729f59fc0f3f6f854e6fce22bebab6ca70b061275"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/902-959.tar",
+  "size": 21154949120,
+  "sha256": "0d8c464160791ab2de313f22ddb60799582670fc1848e2abbf6f0d2919905cbc"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/93-187.tar",
+  "size": 21272832000,
+  "sha256": "8af66961ff37cc9c05345a30bab2a54a03777a03ec9e39782c4648043b22e2a4"
+ },
+ {
+  "path": "v1.0.0/投放小球/FOURIER-GR2/960-1017.tar",
+  "size": 21137848320,
+  "sha256": "59a6f1bd37661aea976e30212435fb62ad643fd74df9fdeacb9dd49f7f4f3645"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/0-197.tar",
+  "size": 21434470400,
+  "sha256": "0004ddf26a5a17863787b218b032f2acdec7108b8668a24729e0e637f4d312f3"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/1068-1204.tar",
+  "size": 21381468160,
+  "sha256": "1b3de910d0ab7546995e85ea8499d45a4e94417d2eff6076eb56deb70add4dd2"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/1205-1330.tar",
+  "size": 21400750080,
+  "sha256": "9e654d84e4b6883b3a31039dbd2ab98d4b14d5740c1d25d0fc34a7b5d2c12649"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/1331-1460.tar",
+  "size": 21408307200,
+  "sha256": "c99f11cee7acb3563f7d0e9f3b8c564f69fbe771ce257edd0278595c2ea692d1"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/1461-1599.tar",
+  "size": 21406545920,
+  "sha256": "34f41c9191fd7f489f52722a04b60292cc68b00d9730aa7438c468011d335c6f"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/1600-1738.tar",
+  "size": 21395548160,
+  "sha256": "5fb911ac46987eba004227bb2eb395ef96f7533da4c4e0df87b4ecb143b44b8a"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/1739-1888.tar",
+  "size": 21446092800,
+  "sha256": "a9cce11061cf3962939d449404b17d7dd73aca0fbd326df2e55ebe9cb55029cb"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/1889-1983.tar",
+  "size": 21229998080,
+  "sha256": "db7427fc6604cf426aaff90875b86198781755cb58f1910f5366401e4f270249"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/198-386.tar",
+  "size": 21427752960,
+  "sha256": "96c870d5fc68af0b1cfc7b4061dac4d7e0611da1a84ecf5866ccb718cbebc67f"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/1984-2091.tar",
+  "size": 21343027200,
+  "sha256": "4a1dad5829c055b6b6964bc556cae904afeb4731281f9bb0aeef5c784e007846"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/2092-2201.tar",
+  "size": 21423032320,
+  "sha256": "b1510cdb25064520c1f525d432b8a4db874adddf7f1bfd882202d8a5707536c5"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/2202-3144.tar",
+  "size": 21416857600,
+  "sha256": "53a591ddfb06dc285db9a0e50c9caeebbea92fa788331003b93a3a79f054b208"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/387-571.tar",
+  "size": 21451304960,
+  "sha256": "3f097134f0a0b53495ce16a4614152e747fa236a339ca050087d644612afca89"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/572-747.tar",
+  "size": 21354240000,
+  "sha256": "44a3f473079ee374f4d9526f6a8931905381e8581629ffe40f72c4f1ab2a7514"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/748-911.tar",
+  "size": 21307351040,
+  "sha256": "96bb304376a4a77dc289c15cff0bfd0438ab621f57256b8fe688583ac302a6bd"
+ },
+ {
+  "path": "v1.0.0/投放小球/QINGLOONG/912-1067.tar",
+  "size": 21454295040,
+  "sha256": "c67c145a8798fd962ab542661c3d39ac2a3d8fff1705635f14924eb2facc342f"
+ },
+ {
+  "path": "v1.0.0/搭积木/QINGLOONG/0-254.tar",
+  "size": 21311907840,
+  "sha256": "f9c0660137f8f39823e00ab4b3e94b286f51f8ef52f0403dde1249ba0b7559e8"
+ },
+ {
+  "path": "v1.0.0/搭积木/QINGLOONG/0-380.tar",
+  "size": 21435320320,
+  "sha256": "65e34022b307ae0cfe65dd4fe45541bb341a06b84567caff334e03a2e5d2c1e6"
+ },
+ {
+  "path": "v1.0.0/搭积木/QINGLOONG/1005-1182.tar",
+  "size": 21444720640,
+  "sha256": "eac8c5126f0d09ad2ad5f46cfcff397c91de9d04305e42704ee4f9b84931e364"
+ },
+ {
+  "path": "v1.0.0/搭积木/QINGLOONG/1183-1483.tar",
+  "size": 21413754880,
+  "sha256": "2f61d959d6ad274a9f38daf4ce86061bf85ca54574de14916eedc4ef85b73146"
+ },
+ {
+  "path": "v1.0.0/搭积木/QINGLOONG/1484-1819.tar",
+  "size": 21469501440,
+  "sha256": "1ba6a967ef000798737288d66450824e7a29ce20b23c767e67b0e8412459c72e"
+ },
+ {
+  "path": "v1.0.0/搭积木/QINGLOONG/1820-2131.tar",
+  "size": 21440215040,
+  "sha256": "34007b514a6f5656bf7bec9fe41474d7148f00949ea11bc6e51da4b6645bb641"
+ },
+ {
+  "path": "v1.0.0/搭积木/QINGLOONG/2132-2308.tar",
+  "size": 21451386880,
+  "sha256": "8952a9ca037401ba0142f5cad21109572e7c318c86d704e6a9de95cef4e49bb5"
+ },
+ {
+  "path": "v1.0.0/搭积木/QINGLOONG/255-361.tar",
+  "size": 21323253760,
+  "sha256": "b4d783887c6abe17b79b77f3ccaa668e6ba59e4ac084f925df7687f18f33b88c"
+ },
+ {
+  "path": "v1.0.0/搭积木/QINGLOONG/362-465.tar",
+  "size": 21442979840,
+  "sha256": "f295624ce259c541a5519a4ebf877159fff86e9e26fae50d053ba587c055e391"
+ },
+ {
+  "path": "v1.0.0/搭积木/QINGLOONG/381-675.tar",
+  "size": 21451765760,
+  "sha256": "5c152ed2429e03a9f435fd3cefb02b946009220d05bf0b48529d2189477308eb"
+ },
+ {
+  "path": "v1.0.0/搭积木/QINGLOONG/676-1004.tar",
+  "size": 21437040640,
+  "sha256": "78956b6cd0d0495a741dd365e59e69fe0ef9a758fcfb0eaa9eb3768a56055741"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/0-83.tar",
+  "size": 21440931840,
+  "sha256": "677e66fb8c4af899e0606ba3a542554d3bc4555b43824214cd4b4f276b79dcbc"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/10184-10510.tar",
+  "size": 21441136640,
+  "sha256": "15e89b2740df1fd9e2fc83b1717784ffc8075d5ef2e246e100113771d5c7bdc5"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/1084-1184.tar",
+  "size": 21415997440,
+  "sha256": "1768fb3ee94efbc17431128930176e9f6166a457c7600baa6f8175d12f5d535a"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/1185-1282.tar",
+  "size": 21304074240,
+  "sha256": "35c8a049fca3103306ee3424a235374be3b0bce98c2407dcaeda04f71d868109"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/1283-1380.tar",
+  "size": 21386270720,
+  "sha256": "863b571aed86bef4eebbda412c0b3edc33684ad47133928f7180bdb9afe039ca"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/1381-1476.tar",
+  "size": 21255874560,
+  "sha256": "bad5217594dffd8445f3306828aaf36279544d5b3d6d180431d10cc65a9dc506"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/1477-1578.tar",
+  "size": 21379829760,
+  "sha256": "75280ad9895ff2b706c3d77ab5749fe412763faad1bf2fbe1931b17ee0ee7290"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/1579-1678.tar",
+  "size": 21317099520,
+  "sha256": "1f7e6445e455653909c823a70093cee518184d22a63fc26da001e57ac4074f41"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/1679-1788.tar",
+  "size": 21428152320,
+  "sha256": "63814423730721a1b3605f97171904f98f98f28e948cee92a4e9b8d971147016"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/170-254.tar",
+  "size": 21393920000,
+  "sha256": "4833381efbe6560a3199b262be3b4e5d83a9b372429abb6b847eeed61a1ab19b"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/1789-1903.tar",
+  "size": 21387520000,
+  "sha256": "911eb727b45d8d19cf38ea2255def91c3f44509cc3550e066cc76d6154e7b4f9"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/1904-2005.tar",
+  "size": 21288386560,
+  "sha256": "837646862935064d86cf74530fd9d58e88827d6b67abd0503bb099233728d849"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/2006-2107.tar",
+  "size": 21402378240,
+  "sha256": "799a64ed1caccc11c398630123ea430250b7aa2d9fd89d79a3fea43beba2d3dc"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/2108-2212.tar",
+  "size": 21405143040,
+  "sha256": "4e98c53776f9233622681824abd484f1aff26825be2cf9b4b746b291842a444d"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/2213-2315.tar",
+  "size": 21459066880,
+  "sha256": "df71b957f904155356233c73725da35bea3b87b548a269a00a05fbfc24efaad8"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/2316-2419.tar",
+  "size": 21324574720,
+  "sha256": "c691093d0ef7e79c37b353d7abb33e6cd859d014f0787b0b5917277c23429e85"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/2420-2623.tar",
+  "size": 21472583680,
+  "sha256": "e555d9f030c8a08b82e84bd31d854fef14d45e37d52030cffb414233a4cf8119"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/255-338.tar",
+  "size": 21326110720,
+  "sha256": "58e324fb4bde33a2f24cfc8e08f73a239370fb8e596ed950c7c83ae22ccf0bcb"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/2624-3177.tar",
+  "size": 21470955520,
+  "sha256": "f895b4b8cfb40c86910540fd3ea2bc28a723db3ecc3bc1eb63c0f3aa0fd89184"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/3178-3259.tar",
+  "size": 21268193280,
+  "sha256": "f2a8565bda89ec518472e5dec47969d9af919bab8b85b0edf72bdb25a161f026"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/3260-3344.tar",
+  "size": 21254072320,
+  "sha256": "fc3607cb6cdd53b7e1a11644ce7992becba6603ea738dca3146896511f789862"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/3345-3432.tar",
+  "size": 21460367360,
+  "sha256": "0c784bd40cff4754b0ec25c6ea56aaf406fd03a742a7be5d5c2b24013d028b7d"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/339-424.tar",
+  "size": 21465569280,
+  "sha256": "0415341c8f46928aeba3cbf8572dbcaa0a125f6fb48c75596837bc56052833ea"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/3433-3520.tar",
+  "size": 21388103680,
+  "sha256": "53e9a473ca2e5245429d10f2c9044fbb127ba3b2248f8651d30d4e52c563b5c0"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/3521-3605.tar",
+  "size": 21420922880,
+  "sha256": "cd9a5c24f3bf4f5c93e8d943dfd93632d4991aadc802f9c59224954295921608"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/3606-3698.tar",
+  "size": 21294632960,
+  "sha256": "3c4b18aa0bebc67fa057a71cf0b3549bd7efaabac2fe21cf1d750908b18eb631"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/3699-3793.tar",
+  "size": 21253928960,
+  "sha256": "c7634729d9341acee6ce35ad79c07c7b592a4f6a1cdf19377a3f5bb332124466"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/3794-3884.tar",
+  "size": 21379215360,
+  "sha256": "15b7e1115408faa6ecc899e056a1b21c93118e9d4380d08a32a97128de99bab8"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/3885-3980.tar",
+  "size": 21464934400,
+  "sha256": "f757408b19ebefc85ba3abf6d383b16c2b4a09c30c03ec99a5e23dda4e3db9e2"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/3981-4074.tar",
+  "size": 21361469440,
+  "sha256": "e03d08c4b78243d8e3a3e08151d11890de28bb64d27d5acb11536fa44a333943"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/4075-4173.tar",
+  "size": 21266206720,
+  "sha256": "b216e1fd7f2aea79914007e5e798a41e2e67ac4f2bf5fd10bea6a70b6cb913ff"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/4174-4274.tar",
+  "size": 21424967680,
+  "sha256": "1339259f3a934d5ba7ca5675c57df049a60344b51e2d64fa1e50be52d39666aa"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/425-512.tar",
+  "size": 21379000320,
+  "sha256": "1b1f717680ec39518104fc8f579b37d8d7c9b6bd5e9b5db7681dcc1bf1df9d4f"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/4275-4374.tar",
+  "size": 21388339200,
+  "sha256": "02dfdd4a49588492cb08402c4ee1d2eb0f7aa9017c99579eca49255751e8f2b3"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/4375-4471.tar",
+  "size": 21316249600,
+  "sha256": "a77836d43b559cc1a10c0dde204be4339b11c5fd2565b576a051cb4430e6d034"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/4472-4565.tar",
+  "size": 21253068800,
+  "sha256": "26827f4a8363264391fb780d508e03e25633b7187b4637c5f9c63e0e83c79ba2"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/4566-4665.tar",
+  "size": 21363568640,
+  "sha256": "42d05dab58ab823f3f0de16284e92692a1301905a84ad22c852179c6fd5e5f59"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/4666-4769.tar",
+  "size": 21395066880,
+  "sha256": "04364405947525d16b2e1c3465adfdd67692e5197017278108707b8fc5d60de1"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/4770-4869.tar",
+  "size": 21360087040,
+  "sha256": "ce968da5e296537b3165e5e0b9272e9d2211830147744c8915e74fbd315a9bbe"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/4870-4978.tar",
+  "size": 21445570560,
+  "sha256": "dcd240f1b7e1fc4e68f940a8b1c19cd513ecd5ef58e399a74a22830aa66e8330"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/4979-5093.tar",
+  "size": 21458114560,
+  "sha256": "ecc13bc868910fdcc7ccf7e9dc99ba9f6b0aa72adbc0de91c68120681fd580bc"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/5094-5199.tar",
+  "size": 21407395840,
+  "sha256": "8e724106c02067d488f6a0fecfa9c2b7b1b9769722b87a751b6b917ca53b476e"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/513-607.tar",
+  "size": 21343713280,
+  "sha256": "ced5ed4e8e56756c56280806d4c9a8fd5ae3d811384f804cd9e327a8beb1a962"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/5200-5301.tar",
+  "size": 21344593920,
+  "sha256": "f57983602a42a4302a11e9bf775fb23c84d2e24d1a919e91b4c6ce87e520a460"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/5302-5404.tar",
+  "size": 21377515520,
+  "sha256": "245feec5f5a75dd82e3f5e036636e51fbff06d2d56e80f421ddf89470b5787bd"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/5405-5509.tar",
+  "size": 21428008960,
+  "sha256": "a7404dcf3e04036ce627916988e34c735f2bca19bba109bc422e9cdea6a3d1d7"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/5510-5611.tar",
+  "size": 21399459840,
+  "sha256": "70800babd1964ca8d5b87e9aea744a2db61eb33cb56503bcd82ebed9b6590d0b"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/5612-5718.tar",
+  "size": 21414328320,
+  "sha256": "312e53b8a46b0f5bf16741dbef0c8dc0feb8e47c75e9f624b9368517062353b9"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/5719-5847.tar",
+  "size": 21447249920,
+  "sha256": "7a4298a2c21c66e373f4ac96b51b19c91d25523d20fde589b062b20ff239e700"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/5848-5991.tar",
+  "size": 21463152640,
+  "sha256": "08766eb953ed5e8e797490eba5270cd6bde10e8b67a0a3f0d57463ca0ffa749f"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/5992-6136.tar",
+  "size": 21464012800,
+  "sha256": "d0357bb69527f4664bba113ff2e6e8b40c77225d2418eadcd524eb904ed7274b"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/608-699.tar",
+  "size": 21350707200,
+  "sha256": "4040a0ca3a84f4fb6d9b03058060eb2f12b90b2f0a93c157f6cce6338d1b0271"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/6137-6278.tar",
+  "size": 21468815360,
+  "sha256": "f494efe09ea9e32c3295013fadceb0d4e09a8e84f365eed73fee7228387f3c76"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/6279-6448.tar",
+  "size": 21405440000,
+  "sha256": "c86de90d02032457a8f1739f93e909486ab8707284c0314216b63a3fc29d6558"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/6449-6621.tar",
+  "size": 21448437760,
+  "sha256": "12f44756969813147b908f7c91d125947fafa194b6d642e1772c97a652fe8255"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/6622-6795.tar",
+  "size": 21402501120,
+  "sha256": "18c62407849245f21f914ff32064542b0934a39d34dcedf6ad776d63d84e37ae"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/6796-6988.tar",
+  "size": 21410795520,
+  "sha256": "35debcc2d125801d76ac0fe67efaf46560885a07b8c3f580f63577dc1857f6d2"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/6989-7199.tar",
+  "size": 21455749120,
+  "sha256": "2cf50f8591a7342fb9f9e80703e9bc891fa4658d945c1430e9d64a537cc33f71"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/700-793.tar",
+  "size": 21425459200,
+  "sha256": "2f0e14092d54b47a21acc8620ef846fabadfe24ffcb9189893039b572603488d"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/7200-7421.tar",
+  "size": 21446522880,
+  "sha256": "8e925ab7cedeb2f0448d561ff5455e35927541c99af79c454223c6051497c65f"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/7422-7654.tar",
+  "size": 21449902080,
+  "sha256": "9cafce632a60dde254399c5b2c3757ad63b7eea570b6cab95859a5620f1773bc"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/7655-7889.tar",
+  "size": 21426257920,
+  "sha256": "d84c645590f3fce6888eaa84979de1abecb2445b7f8714f41cbdbde023c2874a"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/7890-8125.tar",
+  "size": 21418496000,
+  "sha256": "39b077cc8fa99c08150fc2372cf81ca20c38bdf093d2ce72ca4855bb4026f935"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/794-888.tar",
+  "size": 21232609280,
+  "sha256": "f286abcbe8be6398df3bd819087c608b1755fdb2d57598ca9cab967aa54005b7"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/8126-8387.tar",
+  "size": 21470801920,
+  "sha256": "27afb563aa9644a7b5f714cf3c2102203b48bffd978970d3527450d94941ea3c"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/8388-8633.tar",
+  "size": 21430630400,
+  "sha256": "8e9472176f79deb09bf979d488bb4ba94dc4e5e40fb6f7ea6921273272c463cb"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/84-169.tar",
+  "size": 21355939840,
+  "sha256": "5b4aed04628bbb72b78410d57c1cd9ea62c27527baa66c49bdac4b38d61af6bd"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/8634-8946.tar",
+  "size": 21445744640,
+  "sha256": "64cb2fb634aa225a6eeaff5480e915e6af9007482509338036f50f9d8af349ef"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/889-984.tar",
+  "size": 21274941440,
+  "sha256": "2715b9a268dac0de635220258330dd5e56a87c61ce76fd3e03b87144f3d250a8"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/8947-9260.tar",
+  "size": 21452861440,
+  "sha256": "11cab508cf8b817462e7a1bbd3279fcb833889d32723f28a9ed721c997289625"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/9261-9574.tar",
+  "size": 21444608000,
+  "sha256": "fd8b41771f34b3273d397ac59c71c38d0ae661d8ee795b8307f6af86f4ed0080"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/9575-9878.tar",
+  "size": 21392148480,
+  "sha256": "3891df57b6449823bd0c3782b5521648afd397daba5d4e819ed28335477b351f"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/985-1083.tar",
+  "size": 21361745920,
+  "sha256": "ae8bd15c58d64592a6ecfccd6963cd00c96c3e8bf6be6466500f63997dee49ac"
+ },
+ {
+  "path": "v1.0.0/文具收纳/QINGLOONG/9879-10183.tar",
+  "size": 21442078720,
+  "sha256": "b0c9f597f520539cb40d5fca9d6eb9389a3358b574718e8124ae1007a4041baf"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/0-48.tar",
+  "size": 21451028480,
+  "sha256": "9dddebd9816e09e56eb411b656dbeb7226210d028e7979185abd52e28c4a59f2"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/1028-1076.tar",
+  "size": 21417728000,
+  "sha256": "06f89f9035d3ba4d566babdac0318db6266de3084fc5582950bfd4443a53e12f"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/1077-1125.tar",
+  "size": 21363343360,
+  "sha256": "7a224626cc3946cfe6362da332de9c0ad41a553c29d7eb1519c2e16bb73038b2"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/1126-1174.tar",
+  "size": 21396613120,
+  "sha256": "7c22a143c5db9baa1def721ae5987e4dfe2ad115b56295fc80ab0293fbeb884d"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/1175-1222.tar",
+  "size": 21057505280,
+  "sha256": "f74bc71c827b5b1a316b63168f707370755fc9fba39afe8c353f13877e0492e3"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/1223-1270.tar",
+  "size": 21071605760,
+  "sha256": "7aefadfba8234abf216bb8da5ade49b219822242d6048f9a285b6f59068677fd"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/147-195.tar",
+  "size": 21447495680,
+  "sha256": "8b4a4e619da2a7c6056bd1a81476a8b16c905292abe2ef70d3329b9b51af92c0"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/196-244.tar",
+  "size": 21399920640,
+  "sha256": "3e3196ab2457354472894e207b2be03d3932e611d21f1f799d1cc5f6124cf86d"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/245-293.tar",
+  "size": 21421946880,
+  "sha256": "3d64d7d145043afccc37b351d8b2261810b4ba10dda78f399aeb79d33031acc2"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/294-342.tar",
+  "size": 21327390720,
+  "sha256": "95a69a11f806c1d05d41833a78f944ca1dd84824daf856cc3e58b527660751e3"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/343-391.tar",
+  "size": 21446635520,
+  "sha256": "bc901dc449d1597f249759f7a929c7645eb59eabffa93fcf4ecedc3d9f41f474"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/392-439.tar",
+  "size": 21122048000,
+  "sha256": "4bbcf691eae146eea080ca24f3a73b2d9d791113770f8f891e5e98dbb65b1930"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/440-488.tar",
+  "size": 21451919360,
+  "sha256": "c27164044ff9371a38871c656aba9a9d1cdad8ccf358c3276e26896b582fdc53"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/489-537.tar",
+  "size": 21344399360,
+  "sha256": "cf8d5da117a33178d6b523651abdcd50a55640ec70ae9edc77f21491e9c9d9d3"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/49-97.tar",
+  "size": 21250713600,
+  "sha256": "b1343fcc5c3e218de6fc65f11e33ac490180c57c3674e4927e5f96b5268c3e98"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/538-586.tar",
+  "size": 21428275200,
+  "sha256": "48814fe9659f8dadd29477047ea45cb73491aaea13dd769282c01457d7502bab"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/587-635.tar",
+  "size": 21350164480,
+  "sha256": "329077aefdbdc905dc3eebe90d0102c8b52fb4c5259b00b3baa8cd7223d9d40f"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/636-684.tar",
+  "size": 21405562880,
+  "sha256": "f4f1a1351360a9f705e4b8501b4b644133ddfb5929e27989c8b6b7bd0b4ec3d4"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/685-733.tar",
+  "size": 21445539840,
+  "sha256": "1e6903b7874cad68d838c1dea3f3c8c3b3c601690376f12882029d47d47bff53"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/734-782.tar",
+  "size": 21416878080,
+  "sha256": "98ed56ba9c73fb9741c7947857e3a90ca03650ec8ddda6fbe087fd2cc8c03a10"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/783-831.tar",
+  "size": 21413324800,
+  "sha256": "8830f0d81b3a812367555dc6b00df594038014da741439bf6c8e844f51890eb1"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/832-880.tar",
+  "size": 21440665600,
+  "sha256": "3371b6b17cd121cc6737490a90b0067b35849b7bec7e04f44bf5ae13341d1599"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/881-929.tar",
+  "size": 21411686400,
+  "sha256": "93de72829a37c8045e03841c8a38beffdb10e215c6bdc36d903b75c36a6f8dd1"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/930-978.tar",
+  "size": 21404067840,
+  "sha256": "db5ad3a9cd0a3cfa59405b6357e10374a1d94ff607c6ffe9b973606674e59327"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/979-1027.tar",
+  "size": 21307402240,
+  "sha256": "6bc2aca17806b0df4529190ebb68c23292e238375e450820fef2cb0bb3551e07"
+ },
+ {
+  "path": "v1.0.0/文具收纳/ZY-A2D/98-146.tar",
+  "size": 21464504320,
+  "sha256": "8590c29717d7b725d812d4cf099fdad24305e5d51a2f7657f51f48c21b0ac0be"
+ },
+ {
+  "path": "v1.0.0/挂杯子/QINGLOONG/0-220.tar",
+  "size": 21429811200,
+  "sha256": "eae44a6b5c5ee91a1e679b9cf46d5c9029296121ac18caa0cb7bd77aaf2d0f98"
+ },
+ {
+  "path": "v1.0.0/挂杯子/QINGLOONG/1043-1286.tar",
+  "size": 21469982720,
+  "sha256": "b45637e4ba70d9a08d0a627cef24cf072cce6b8ada0061f34bc3b3e00f6eee93"
+ },
+ {
+  "path": "v1.0.0/挂杯子/QINGLOONG/1287-1533.tar",
+  "size": 21472501760,
+  "sha256": "f493ede0029106a1461d470854d27083db2282cdcd312b6b227286361e8aa491"
+ },
+ {
+  "path": "v1.0.0/挂杯子/QINGLOONG/1534-1790.tar",
+  "size": 21456650240,
+  "sha256": "1341c98fb6727423f31bcc06405b655828bfb4866b92a253585773abba50c16c"
+ },
+ {
+  "path": "v1.0.0/挂杯子/QINGLOONG/221-456.tar",
+  "size": 21455974400,
+  "sha256": "f22c04ccfa01ccd678b238d85c11f4a7cb87a88b9ac5fb57e5ce17656fd8b0be"
+ },
+ {
+  "path": "v1.0.0/挂杯子/QINGLOONG/457-750.tar",
+  "size": 21411584000,
+  "sha256": "7ff64bcb320a7f64281271e31a28724c38aa849fa534173b032986d243bb41ac"
+ },
+ {
+  "path": "v1.0.0/挂杯子/QINGLOONG/751-1042.tar",
+  "size": 21428049920,
+  "sha256": "979116d6f7e2522c737fb8a746983832060656ed2feb0048c418191d63d6a0d2"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/0-87.tar",
+  "size": 21224140800,
+  "sha256": "731bef8ed101f8151693659924b05cd54d84f8327efcf75c98903ebd19d9ca5f"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/1066-1155.tar",
+  "size": 21452656640,
+  "sha256": "f993f86aa56c8ff710c5bec61111564840b0457ea57fc4af803645807a13b412"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/1156-1246.tar",
+  "size": 21230161920,
+  "sha256": "a3e6b1ee30dd1701cc29c7498bbf6068f2a3695b327f09934abf4593c5ea3b06"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/1247-1334.tar",
+  "size": 21363998720,
+  "sha256": "521649fc97b1d25f0a9c267dc6feb7a76e898d493ff4569c64abbb5a45f79d83"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/1335-1424.tar",
+  "size": 21471129600,
+  "sha256": "cbf53138dfae759956966c1e57ea79deecb1c827015981583656930316aa32ee"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/1425-1512.tar",
+  "size": 21344788480,
+  "sha256": "f474db964c0f4c17ceacbfa63fded1b54c8291c3fe7584d5607a1f3eff1e6a3e"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/1513-1603.tar",
+  "size": 21427947520,
+  "sha256": "547b23bc23845422e8b06b1bb9be563789003b2fe8fea1ba4968672d839e996a"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/1604-1691.tar",
+  "size": 21310853120,
+  "sha256": "9264c99983b9825fd437e3dc7a52dc33e1610a56d237d4939d2809d256b6221a"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/1692-1779.tar",
+  "size": 21446420480,
+  "sha256": "a57f153d00d3fbf3bca76239062aa9c86c537446cacfa0e00c266febc3e40593"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/174-260.tar",
+  "size": 21317406720,
+  "sha256": "790194bef2286ab80b18f335c4bda93dd2e8690d557d5ec6ac0f67e0191b2da1"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/1780-1869.tar",
+  "size": 21353338880,
+  "sha256": "8c795c1af9ab2b4ef2e16f103e59b12c5180b6f56d7069ce4c77a7bfea9920ec"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/1870-1957.tar",
+  "size": 21298309120,
+  "sha256": "78db14994be55befa308145ba8bbf3f4112921e68be037571af8caef1325ac1b"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/1958-2043.tar",
+  "size": 21416478720,
+  "sha256": "7553286c0be1b6a1b8e8b7a4ea6188b2242baeccb5209cb672966a5b479af3b3"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/2044-2129.tar",
+  "size": 21429422080,
+  "sha256": "f7ab03688c4fdc80ead0c405d80974067d6eb6014acfdcf0127c1ca7707c194b"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/2130-2219.tar",
+  "size": 21290762240,
+  "sha256": "c5351e7371a280ce01d7c8e59b711836b06272f2e98c13a919ff03b77660eb56"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/2220-2310.tar",
+  "size": 21474856960,
+  "sha256": "66b48c721a21cac97baba822599ebf4b986586d41fed6c15dca7deb2a73d8b76"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/2311-2398.tar",
+  "size": 21460357120,
+  "sha256": "7031b3019067dfa308048433a20cc5f41148e72d93652c2f6558ad5bc691a013"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/2399-2487.tar",
+  "size": 21412884480,
+  "sha256": "bb1d87095c6f0d84e52080b76c0f69360dd5a084eec00c506181b198e9b4ad97"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/2488-2579.tar",
+  "size": 21461442560,
+  "sha256": "698f9960a461d9189a9c495ebfd3597ec120fe67817a3c2666f25895f06ebaf2"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/2580-2666.tar",
+  "size": 21458616320,
+  "sha256": "bf652708d5e65f9c447796f4c3d02f6cfc2fcc88a0e1ea035123a8e7884d4dab"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/261-348.tar",
+  "size": 21289205760,
+  "sha256": "49d26c844b9b26453d4b89183002397dfadd78facc92b1417f6048a4470bca7c"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/2667-2754.tar",
+  "size": 21292441600,
+  "sha256": "c6b0d8e94106e8aa96cd4370d5cfdf6de33f16480b00befb30ab14b8aa65eebd"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/2755-2844.tar",
+  "size": 21385943040,
+  "sha256": "13822dacfb85114dcad64b758223032a627fd68a8a06c4be5be311ec8f7669fa"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/2845-2933.tar",
+  "size": 21298288640,
+  "sha256": "5e51e8b46027e24e07d9a8dd720816bb879408d2373b5b782146f2a399c8267d"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/2934-3024.tar",
+  "size": 21465436160,
+  "sha256": "b1bbbe94d7dd6ae59d789eb63cba9b3823d557282bb7ce1828bb5712682def97"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/3025-3113.tar",
+  "size": 21372037120,
+  "sha256": "39ab882680562de2b0f4fcf7728b542147109123c30e4c75ebcc98fdb7181968"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/3114-3202.tar",
+  "size": 21372682240,
+  "sha256": "8128c30d05e5a33de61f1625f4dc0e3af57c7ae57cebb121da430f4a03b57fdf"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/3203-3290.tar",
+  "size": 21444997120,
+  "sha256": "56e6556b32f63e6da69c994054419384030f69f3eabb2d6cc68e279adc82ed28"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/3291-3379.tar",
+  "size": 21264732160,
+  "sha256": "65296686f2aa31ebcdf835fd46ff4be5586bff4f264122e535c954c39764eefa"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/3380-3469.tar",
+  "size": 21451304960,
+  "sha256": "2f82e87a6e5c630a2d5ddacc8e21af447459ae56fc2219c35047e2d4c965ba64"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/3470-3558.tar",
+  "size": 21231144960,
+  "sha256": "b811eb1c96060361e8779635d595cdde5218eef5d1938170cf1565da6c228ab9"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/349-436.tar",
+  "size": 21301770240,
+  "sha256": "3ffa4030f3a8e7395b5dc0a5681027bd3b779c3e7776cb1a84c519307c9a04f6"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/3559-3649.tar",
+  "size": 21220587520,
+  "sha256": "2d7810dedd18eeb633f486ed10dd705c027ea95b06c54635eb85cb8e33f0b89f"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/3650-3735.tar",
+  "size": 21275832320,
+  "sha256": "d3b9f4f7fb23f2d06ec9ed8414086fb1cda7ff1a787dd651fccc7a641a2abcdd"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/3736-3823.tar",
+  "size": 21246904320,
+  "sha256": "979df68e839df11cdea5b2e943d51b3bcf345168a02a1466133af472c0d3811a"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/3824-3910.tar",
+  "size": 21435228160,
+  "sha256": "810a4e881c27d70af17e8c341c7bef11cc509665f2cbbe1c2d19a6e515cda00b"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/3911-3996.tar",
+  "size": 21276620800,
+  "sha256": "9ce07ad0695dc000f35ff34550b035a496d26967c325c2dbf23b0ba412651a03"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/3997-4083.tar",
+  "size": 21188362240,
+  "sha256": "3bbf4256188703b02795aee34121d44fbf7eef61c928ed187407b2e213148120"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/4084-4170.tar",
+  "size": 21223741440,
+  "sha256": "e7b272de02aeabf0ac29e62b52c2b0f545abd4b8a4a7237f78fb0082d6d296af"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/4171-4261.tar",
+  "size": 21286072320,
+  "sha256": "cbf97135a45a55f8bbd2b4c45a4b2d893c28e031f6068b9087c5bc6affefb6f2"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/4262-4350.tar",
+  "size": 21432371200,
+  "sha256": "d841f362d47d6ba20d0de469cc0bbc8ede680232e420bbfa40a6fece9edc3024"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/4351-4438.tar",
+  "size": 21431603200,
+  "sha256": "c5f013a7e8d611a0bc2c0fb17150b7b31c6fb1f6d0a04088efbf45bde04d6ae6"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/437-530.tar",
+  "size": 21331834880,
+  "sha256": "288a7dbf5da6ee487e3b292df02d777d0ac46de1461a3e0de66c28698d6e0a45"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/4439-4528.tar",
+  "size": 21455493120,
+  "sha256": "2522ff61d9be95cabd6c3964c396c6bced2087540f44848446ebab12a5279207"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/4529-4618.tar",
+  "size": 21338664960,
+  "sha256": "bac0f9fbf49446f71e23f30ea203817420f671270683bacb4581326851b2e891"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/4619-4708.tar",
+  "size": 21350707200,
+  "sha256": "e91512db3a8ee6af51ea81579fa53a4a64170bdd62e32ec9c05507d0b2661176"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/4709-4796.tar",
+  "size": 21319239680,
+  "sha256": "a8fda2ee1ba166de03ddca617a9e9f490f8a28f6571ae42adc14527c7284ff18"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/4797-4884.tar",
+  "size": 21251297280,
+  "sha256": "60962e0184beafd692ba08b1d0b06f718350951f280909229c08e5e727ffde34"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/4885-4972.tar",
+  "size": 21389250560,
+  "sha256": "8ae7bda0c5f76a72b95de146ff4cd85e881be2be8d0866e3fc5f65bd9b520fed"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/531-621.tar",
+  "size": 21259479040,
+  "sha256": "9f24f1d5a498c9cc5a2e1d9a7f3d150e59c768f66bad2db1c7c0d90583924ce8"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/622-707.tar",
+  "size": 21323509760,
+  "sha256": "f3149e689c8e352d279ebffa1daac0d7ea5b60d2f3d7ad8f4790d5cdda250995"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/708-797.tar",
+  "size": 21252321280,
+  "sha256": "664e59b1c4a754c8fb423eba870f80aaad603811a821252b0cd866c70cf3aa73"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/798-885.tar",
+  "size": 21458196480,
+  "sha256": "5b83b010678a104a16f4303321cb23a4d9e049531a58f69b843b82901fec2c47"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/88-173.tar",
+  "size": 21238200320,
+  "sha256": "070225f135612762ca0e38ef21674974633b92c27629cf3ec9dcd61d491f2ca9"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/886-976.tar",
+  "size": 21371863040,
+  "sha256": "3528eba99ff36caa57487a769bcf916d3d540077f7db1388d12c509edae00723"
+ },
+ {
+  "path": "v1.0.0/叠积木/ZY-A2D/977-1065.tar",
+  "size": 21459025920,
+  "sha256": "a0ba636ead51990a41b6db0a99240db4b332a2d89951ca67db5740c387d8840f"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/0-40.tar",
+  "size": 21150423040,
+  "sha256": "7fb71c5520bec42c97560255ae223b0176423b32a094f179470dbfa4819b8d53"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/126-168.tar",
+  "size": 21048330240,
+  "sha256": "89a5aa1f4037d5ec16c2b4d1d0e160e810c674618cceb5496ae3fd4888b371a4"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/1341-1384.tar",
+  "size": 21267609600,
+  "sha256": "890f9f9c8f493d9606d829e52996faeaec36400f9613f22b73f74d196a98fb1f"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/1385-1428.tar",
+  "size": 21327677440,
+  "sha256": "a44f23a77e7c8cca96e38ad47a532533afcc56fbfc207afeeb78bce85a359cf9"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/1429-1472.tar",
+  "size": 21443706880,
+  "sha256": "92fe851646eb254202ba46b33e78c1454e9346f76cfd566e857b21db85143ff2"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/1473-1516.tar",
+  "size": 21316382720,
+  "sha256": "3327e890a1cfb1b05e74dc2c0b9be57226f34bfa886f8da662b369026dc0174e"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/1517-1560.tar",
+  "size": 21302108160,
+  "sha256": "fbb0b16dd575b7737f5ffaab7606d5fc49997861b6798d9a8c35015ccf3b17e4"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/1561-1604.tar",
+  "size": 21106677760,
+  "sha256": "02c3cc619c2a750c331f44c2d56c72e15dd68e4764edae5cbac103069425ad5a"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/1605-1648.tar",
+  "size": 21288826880,
+  "sha256": "0124e88ede7d39a738c7b77fd29444e8ecdbb797bb9d988ff6df8ce90022eb13"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/169-211.tar",
+  "size": 21393264640,
+  "sha256": "3806e67a079e0986d3c85355341ab99ee7d256417c759bfc12819fc2fa6a5c0d"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/212-254.tar",
+  "size": 21181829120,
+  "sha256": "41e1b0f08d38b5cb10a2b01b4ef1403b2bfb85f59fa4addb922a9ed607027c05"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/255-296.tar",
+  "size": 21132881920,
+  "sha256": "35325d689f85b195c602766cf9b26988a3ae36869bec203135627bc69db67386"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/297-339.tar",
+  "size": 21462794240,
+  "sha256": "c43a273290aeeabb99e5496ffda03530a7d3f9a252dc35706c3edc77049e8654"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/340-380.tar",
+  "size": 20938332160,
+  "sha256": "5d97432deaa00f2941da05116a9f665e80569f5c6b12476e8769b5ecdadac570"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/381-422.tar",
+  "size": 21129461760,
+  "sha256": "0a215344ba06a0b78ad9f2cf6a68a2db93eda8ce99710e32485da51ff514d96c"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/41-82.tar",
+  "size": 21360455680,
+  "sha256": "48ebd28e1354c27abfab1b549401084b3ca0e44f8c6eee2fd825848bd0faf2b3"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/423-465.tar",
+  "size": 20964751360,
+  "sha256": "a5c4e6eccbb8c650153abc36186c34e192c494930320ea905f55ee39b428e3ef"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/466-507.tar",
+  "size": 21171281920,
+  "sha256": "57baae48f7b37f5ac7cc0c499821be6eb21ebcaf01d5dc647a988c1982910850"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/508-550.tar",
+  "size": 21280583680,
+  "sha256": "35d1c132471a81aeb1b81fa29367e6dfc4c2b0e09b774b268d108b4167253f93"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/551-594.tar",
+  "size": 21312174080,
+  "sha256": "dd341d882a7b83638e3e514588974703246b8384f63ea0f027227bdcf1447aa7"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/595-637.tar",
+  "size": 21097216000,
+  "sha256": "06f2929d96a9b0d25c4ade1d3bb27b2b0b00729e9a6aaad1ced09aae32b1b522"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/638-681.tar",
+  "size": 21033758720,
+  "sha256": "ca26142001dcf2a4fe738d13a4c38db721820aa2904ebca412af2c5ebb25c664"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/682-725.tar",
+  "size": 21463511040,
+  "sha256": "5ce6de2bc9a717a3999a498fd07ea139ace704214a79f285194c65aad9c471c3"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/726-768.tar",
+  "size": 21336709120,
+  "sha256": "8bfacbb28d265023422fdb1097e1646c9614f583c9a664d34d1a74bdb536e85f"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/769-812.tar",
+  "size": 21414318080,
+  "sha256": "d216f495e5400d530cc8d3ec3d4e7318dec87c86337c15c8bcdc50c6aeac7ff6"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/813-856.tar",
+  "size": 21118218240,
+  "sha256": "fb956d5bb696f9b815d44d6688748daeccc52625dd6d59f7fe675e98f6e99f01"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/83-125.tar",
+  "size": 21357496320,
+  "sha256": "e1831fb4fccd27080fee297a055b541bf094da68b3895a258750aa18e3155c14"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/857-900.tar",
+  "size": 21225246720,
+  "sha256": "c56a53a9e38a00c0bb169124a4665f159891edf25f4b038a8e748e6db42c6770"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/901-944.tar",
+  "size": 21095290880,
+  "sha256": "ab3e8bc78adbe63e1c8976f5fa47c96cfea3732702bde8f823598118c05c8b7b"
+ },
+ {
+  "path": "v1.0.0/药品采购/ZY-A2D/945-988.tar",
+  "size": 21155450880,
+  "sha256": "9c281dfac80b1cb8caffbde966317950eb7e8decbdd5c0c5dfa043dd3520de77"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/0-62.tar",
+  "size": 21425899520,
+  "sha256": "9db9706a88a7a5372b14c8584280e01e63fe52e96e1616dec901b485f662a8d8"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/1000-1069.tar",
+  "size": 21163335680,
+  "sha256": "0345890da5a3a236dd0a85c4db3fad4dd43cea260971bbfdcb1592fb3b0db810"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/105-164.tar",
+  "size": 21281669120,
+  "sha256": "4e0a0a42280067953ae827fecdb662b9e89e8e6c2fd903d117dd00efc74cc35e"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/1070-1133.tar",
+  "size": 21400698880,
+  "sha256": "d74baab3781c3eb48ef34ce02e8090fef478b460563e7f3fb1dde0dac84583aa"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/1134-1198.tar",
+  "size": 21415577600,
+  "sha256": "e512440ae77d07769c78cd9fc554441a5092266c087e89c2c5957ca684bd3123"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/1199-1263.tar",
+  "size": 21334599680,
+  "sha256": "a3c4c5202334e633d0ba3e251040c5b52c38eee889fc51495613637332fbdb41"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/1264-1342.tar",
+  "size": 21359605760,
+  "sha256": "144c24ce7e200c6efba3c9764f8d37da76b0eb166846a35028c7df70208a0035"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/1343-1433.tar",
+  "size": 21441402880,
+  "sha256": "ae241169c7139d4b497829eb97bce0192159c1f883177c7b09eef4370205f6ff"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/1434-1578.tar",
+  "size": 21415024640,
+  "sha256": "0dadbf44ffae2bb2d49138314b0763a60bfa5c367bc9470b7683f0bcf16e1796"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/1579-1726.tar",
+  "size": 21373562880,
+  "sha256": "cb765b924c1fa3eb418836f3e00e04508f6a11fc8b00042c0d3b325be99fbfe9"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/165-227.tar",
+  "size": 21425541120,
+  "sha256": "9719bad5e4787f7a6781b0f1231353735233b5ed5ad581b52054554cd0d3b97e"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/1727-1872.tar",
+  "size": 21396203520,
+  "sha256": "e637f457c5739ed0e7038ba33734c24553c54d7b56e96f36a25757f0c0cd9d15"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/228-289.tar",
+  "size": 20984719360,
+  "sha256": "3ced93f11a4609546dcb15652e77f4b108bc5805cf5c90ce1ce00c4916ebf4b5"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/290-335.tar",
+  "size": 21295360000,
+  "sha256": "dfa620374fc82c5b9b323c2f9f33b85f63108c44a20b09349493db77ce942aa0"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/336-392.tar",
+  "size": 21460787200,
+  "sha256": "2ad7d3b92f7fc0d4a882d66193b94a16c5f877f6bb816a2257c44f7ed5ed6671"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/393-435.tar",
+  "size": 21386946560,
+  "sha256": "d1076ad5cca0569515d4ff17a54179d67a1da699add5bc05a420b9caa3d896d2"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/436-489.tar",
+  "size": 21170626560,
+  "sha256": "44d7f4847996853070e52f2524d67192e2dcef30d6b0add72cae805bbe2feda0"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/490-545.tar",
+  "size": 21341235200,
+  "sha256": "73a5d4e4f0909e7db6b316ba22d1a944f379536996d65cc38f461c4ae1a7e04f"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/546-615.tar",
+  "size": 21147443200,
+  "sha256": "a378774ce694044a20465dbde6bd8358095b3b1eb278c13dae44bd92a6c1ce7d"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/616-674.tar",
+  "size": 20812318720,
+  "sha256": "216632e23898893c644514e733f377212ffba14aed37608c46779c39a514b3d1"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/63-104.tar",
+  "size": 20995901440,
+  "sha256": "38720f1d3b0e9b606680c19aad6f4f1caa28ea8045cfb46fab747813c7f1c753"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/675-729.tar",
+  "size": 21324021760,
+  "sha256": "31c1b70c350258e3037258577cb5160a077abe5a39ddb17e6d65f72b62ff9de7"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/730-784.tar",
+  "size": 21171066880,
+  "sha256": "c96ddcbb7940b304716d92cd480c457ecdae0dfc0bb21658b1caebee1ef93c2b"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/785-853.tar",
+  "size": 21417707520,
+  "sha256": "1afc61abb5f57c623df96f05d642e76ff0d1cc8b7643102aec9bbe4e83b15f47"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/854-928.tar",
+  "size": 21358120960,
+  "sha256": "f7431540eeaadddbf77c4ff4b28b1c4d3fffa2a8a2337e1fb43beffeafb88470"
+ },
+ {
+  "path": "v1.0.0/食物拾取（花生）/FOURIER-GR2/929-999.tar",
+  "size": 21182269440,
+  "sha256": "6292099b1ae8efc74cf5ac98b7852f22f8f73780965c5f0fd477f3b29b0d41e3"
+ },
+ {
+  "path": "v1.0.0/人机交互_面包/QINGLOONG/74eb5df0-4438-4762-b044-c75f5fd95ecf.obs.temp",
+  "size": 21456107520,
+  "sha256": "531fe262a4342eb020c3f938f756d8bd162671bed0d7579c373e91a76fd53b3f"
+ },
+ {
+  "path": "v1.0.0/人机交互_面包/QINGLOONG/e0dc2125-bf7b-4228-89d0-9895a14dd9f7.obs.temp",
+  "size": 21405306880,
+  "sha256": "781596f1e1b3f0cd263b23573626dfd74a3ea347547f96a0b248cbb99c01150d"
+ },
+ {
+  "path": "v1.0.0/人机交互_面包/QINGLOONG/e7b126c5-0783-4bef-91c2-505e41e43ea4.obs.temp",
+  "size": 21389332480,
+  "sha256": "36275a1451bbf4ab3052c87e60903a448867af521f4ce848375a260d47d880bc"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/0-63.tar",
+  "size": 21222010880,
+  "sha256": "539067b61c702cdea647a81e2504b7c07f3ca4baeedf21d933820e0193fd47b1"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/1022-1086.tar",
+  "size": 21235005440,
+  "sha256": "6a1cd5985d0ebe4c76638438a71225b56d275372e606d4e130dec6c31bc3d32a"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/1087-1148.tar",
+  "size": 21209477120,
+  "sha256": "dde9a3021ed8b8cbb1539eef0a1f35f3d0204b54eac382ce4831403b6e4580bd"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/1149-1212.tar",
+  "size": 21259591680,
+  "sha256": "1ef7c907deacdfda7c93b94b32983adc1dee000ec8f6f83ff0a49e8e762d097b"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/1213-1275.tar",
+  "size": 21158072320,
+  "sha256": "45222251c9cbc821c99d89142753ef606e1aeec3c787b9cf7665c695fe90adfd"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/127-189.tar",
+  "size": 21269043200,
+  "sha256": "ea56f297f868d5d45303a463f2a1df6ce3bcb6c7c9fb48bebbe02fdaaaf8cd8c"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/190-255.tar",
+  "size": 21451847680,
+  "sha256": "2409682bfcdfee0840b8862fb5082e1d253e8b97e6e4efa8f37b04b2a782330d"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/256-320.tar",
+  "size": 21352632320,
+  "sha256": "ab52b401e5876cc05a27a36094547713bd34e585a950d9bf8613b8bb11a37535"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/321-384.tar",
+  "size": 21363077120,
+  "sha256": "577b6ee1ed83b19a896ea44a72079946b8501ba074427179ed197e597a65724f"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/385-448.tar",
+  "size": 21176371200,
+  "sha256": "f929695b152941453ebdbbde66688a7dce21b7572e811fcb107388ac9b2c26e7"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/449-512.tar",
+  "size": 21331578880,
+  "sha256": "cd88ec22c049c48f8613730ac2d9a54c19b827d9b7327bf89200a6739575b39a"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/513-574.tar",
+  "size": 21300080640,
+  "sha256": "811e7f9aea581339ab10cc44208248ab2095bde6ea003ae0ec0a135cf861fc68"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/575-636.tar",
+  "size": 21450035200,
+  "sha256": "b17e13f1249bca0884f075a1d88182cb2e143ffa6da26109d5bdb6b1b6c3e448"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/637-701.tar",
+  "size": 21177466880,
+  "sha256": "6fc697d1ec36f513325d042d03643730148b3893cbc7f48eba67f7a002600ab7"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/64-126.tar",
+  "size": 21193338880,
+  "sha256": "864fcf6e1aa257a8026aa529090abc5c15b3cb5e175c48965cf2665a5d623ee4"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/702-764.tar",
+  "size": 21363353600,
+  "sha256": "920e36437db8374a1917cd617071b8eb32696e59969ad14e7a147c00ea6e4b5c"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/765-828.tar",
+  "size": 21409505280,
+  "sha256": "04e397e73e0069ecd3bbbb48f6e2b322ae42e9f93dbca024651813233c38fb9f"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/829-893.tar",
+  "size": 21436958720,
+  "sha256": "f4786008896e0246aa82988516e09d230a8892739558a539b19ff4692bf202c1"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/894-958.tar",
+  "size": 21377454080,
+  "sha256": "da89cdab8d569421edac0a35f430fcd63bb3ea4fbed1019db5e5e10ff74130cc"
+ },
+ {
+  "path": "v1.0.0/抹布清洁有色污渍/ZY-A2D/959-1021.tar",
+  "size": 21307432960,
+  "sha256": "566fa876297b5eff91ef863af994c2ac37123fd5cd48c4f5e07cca5a6a5f6e6b"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/0-33.tar",
+  "size": 21363722240,
+  "sha256": "716c66700738e79ae583ae3e2b0811f2269b902350838e8905066f841afc7daf"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/136-170.tar",
+  "size": 21300469760,
+  "sha256": "023ae65a37651e83f76f238fa8e43aa5a164d047ef7aff49a58f0057f0ace4dc"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/171-207.tar",
+  "size": 21304647680,
+  "sha256": "e72e41cf835c871657befbe8b5269101304eead6937395942b10166190420670"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/208-252.tar",
+  "size": 21091952640,
+  "sha256": "a9a8cb433387d259152ddd9c7c3330ddd607443695398370cab392e262bfda8a"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/253-299.tar",
+  "size": 21291663360,
+  "sha256": "b22ccbb43bf44b787f188790cd2c7b7836dfd617ec1739d7c344d6ef3312efe4"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/300-349.tar",
+  "size": 21114777600,
+  "sha256": "a364349ce4785fc7983940743d0ca7292a77fae5422804f93c0a4c0027553186"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/34-64.tar",
+  "size": 21397821440,
+  "sha256": "231009879d675597e89383f4fc37e1f2ab6bb625582e076b37f49e0b1d7b16c5"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/350-388.tar",
+  "size": 21409884160,
+  "sha256": "4228f4e3ca389f91d4b0c63d3164808506a597cddc2e4702d6347bc8f80fe408"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/389-435.tar",
+  "size": 21248522240,
+  "sha256": "d13d9d499eed7a4f2c1247ae93f75eed5ae999ab9bef718d40be18b1f9623747"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/436-492.tar",
+  "size": 21456599040,
+  "sha256": "ec761726ef2feb83875101d4424adc34316f98a462dabf9052d9d10f8513112a"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/493-551.tar",
+  "size": 21204725760,
+  "sha256": "953cd2b5c76c89f549a99a2188f2e52a775e765e731e8277803091e52aa7bbf5"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/552-607.tar",
+  "size": 21464780800,
+  "sha256": "c4ec522e180df964505bfc075163f66ea0a8f4971584a0bddc97eb160359f2fd"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/608-661.tar",
+  "size": 21407385600,
+  "sha256": "c38ccaee3e12838f0feed8d26f103c1b95a528f9725e9682e4365e7d0839cf24"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/65-96.tar",
+  "size": 21233510400,
+  "sha256": "88014a3c5cb86d0acd6e0d0d5dd926b088a9f4167df368f8605c1b1a75d8f6db"
+ },
+ {
+  "path": "v1.0.0/积木收纳/FOURIER-GR2/97-135.tar",
+  "size": 21041367040,
+  "sha256": "9e3bac2108ce98aa5dc148de75e9a0e6b315ca17f141a88e6126f8cfe9829ef4"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/0-97.tar",
+  "size": 21313249280,
+  "sha256": "00ed39ecf050184daf4c242600dce9680e831ad3f00842104f5f145d16c2c87b"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/1031-1171.tar",
+  "size": 21360250880,
+  "sha256": "9fd279c0c480b30e872400c2463ce71014b302b08f7d1f8be585c4e92d939f22"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/1172-1314.tar",
+  "size": 21361664000,
+  "sha256": "faf08036d84048d2d07e5d4b206ef128e7f3c41d37953d5996cd43c9995a9504"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/1315-1427.tar",
+  "size": 21456076800,
+  "sha256": "07ceb81def1f79941591431db2260939a51e65842d7a88e9292457b21edd2ad7"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/1428-1574.tar",
+  "size": 21431572480,
+  "sha256": "07f6fad1569a66abd79fab62361adc7b6748354c844f2e4da86066a396efd22f"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/1575-1716.tar",
+  "size": 21398261760,
+  "sha256": "0e19641e48a72cd14a6249bff298797fd3fa2f0aafe0d663013cb1b1bb47bd5c"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/1717-1830.tar",
+  "size": 21469583360,
+  "sha256": "3385b912892d16039837d3a458fb098c60f97ee398f843fda905c0b0d9cbfb5b"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/1831-1977.tar",
+  "size": 21430937600,
+  "sha256": "43efe1cd0088abda98c4909134aa873682abc75706bbc28ecc77fcb408cfb1a7"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/1978-2105.tar",
+  "size": 21321512960,
+  "sha256": "010b7d5ed0a1c99876bb6995d41cc2f3a28cf590f9dddb833e9d7c018e8e8ca5"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/198-303.tar",
+  "size": 21442375680,
+  "sha256": "f06c8762b248256b33f54c4b21ce187147e9a7ede8e7494562a6f18d344c5087"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/2106-2243.tar",
+  "size": 21380024320,
+  "sha256": "edc3b6b420e49e5df44fe799a32659452fca709c827fc43843abf8b43ccb6e0d"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/304-389.tar",
+  "size": 21299097600,
+  "sha256": "5902801a267bd0b8bda9c67718a8091da939e2eda9606cab08c5ed8eabf49369"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/391-493.tar",
+  "size": 21217505280,
+  "sha256": "ee7db69f8790c5f4d93e0cb26f74fcc8985cbc7fa94c6b75bec4edeb26e2b620"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/494-602.tar",
+  "size": 21358192640,
+  "sha256": "15cb839006c6a2ad89415337a3a300a8f7bba2e6dc4cc81542f3fdbf4a6f85fd"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/603-710.tar",
+  "size": 21316147200,
+  "sha256": "c0fca034a9d8d254abadeb6ca6dbc02a04a8af24414bab90a23e8ee46ebce3d9"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/711-814.tar",
+  "size": 21413754880,
+  "sha256": "7b9b8714673daf9888114a863d0cef96fddbd01336f5c1337cc0407111329137"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/815-918.tar",
+  "size": 21388206080,
+  "sha256": "81232450ce16546ab5e2f80b9d4d8bafe4df62c664c25be04551e97aa8823002"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/919-1030.tar",
+  "size": 21332787200,
+  "sha256": "5cf4f0a035fc6d8b2f10ae1c56eba2b10b2f7b8060804a7f065c2af966577090"
+ },
+ {
+  "path": "v1.0.0/食物拾取（胡萝卜）/FOURIER-GR2/97-197.tar",
+  "size": 21401067520,
+  "sha256": "7a6c3e5afd4af3b159567d4dcb00e3454026a342cfa29dbb3d19c5431b90e331"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/0-104.tar",
+  "size": 21384704000,
+  "sha256": "a887b8e8d9aef229051f5eee2cc155dda720486ce373a14d63221bfb4448abb5"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/105-213.tar",
+  "size": 21359769600,
+  "sha256": "900511dcb105d960ba1fd9c5e92bda277364c39aca039a9da02dc9cd8a3c2764"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/1096-1199.tar",
+  "size": 21345392640,
+  "sha256": "bfb92d319dedc7eb291ed5d05eecc2dd32dd4d85a8376c3f091cc6a2666e33ae"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/1200-1373.tar",
+  "size": 21154129920,
+  "sha256": "ab3bc8a9b3d9a9ac9aa359586abfaf2bc7338f53fb8975f4df36afd6ad169ca7"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/1374-1471.tar",
+  "size": 21402234880,
+  "sha256": "f1c71f02f5598e8894e617140d44cf19f7c99d3d4eb0976e985fbc09ba91ebd8"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/1472-1560.tar",
+  "size": 21234452480,
+  "sha256": "c39098ebc0e39e387ce59e8c37ad3b4251a9ee75213d58e99329be6eb3fa245a"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/1561-1664.tar",
+  "size": 21331937280,
+  "sha256": "1edc14eb703aab44bcd28b8aae2aa73a814f2a3f50810931f6945502313b06d9"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/214-302.tar",
+  "size": 21256366080,
+  "sha256": "f8fcd0c73eeb218aaa13741f5b08246260fc177e37f4c8330f804e05a34ca96f"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/303-400.tar",
+  "size": 21441464320,
+  "sha256": "2d49009b1dfd23bc2ffb66d91f35cfd3320a4b5d40a785dc5984bcdbeee0e615"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/401-519.tar",
+  "size": 21465169920,
+  "sha256": "67e75e8c47e6a98fd92dbad236debe785d2626c8aec47928b153b57c0a6afb06"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/520-604.tar",
+  "size": 21391882240,
+  "sha256": "f98ab4a509aba7cb9bfd0f2e67eb1d79bfb12babdc6ff84adb24374a204fd995"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/605-698.tar",
+  "size": 21435064320,
+  "sha256": "9cd184c053c837129efa9ae5dc4fdb315a1d460844006554491eec81274cdcf9"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/699-807.tar",
+  "size": 21330001920,
+  "sha256": "1ffb151d194e82af7c7a9159fe3ab3f812cc108a3ae54d8443ec4d4b85da7270"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/808-891.tar",
+  "size": 21450291200,
+  "sha256": "387016ab2e4bc60a1b5b84c0ec95673b5a7f77c7387e37feeeecd1415afb64ce"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/892-996.tar",
+  "size": 21339371520,
+  "sha256": "25845993e996216c83aa3e149e05bf2afec5e249a91b08d422173d6edff9b40e"
+ },
+ {
+  "path": "v1.0.0/传送带物品分拣/QINGLOONG/997-1095.tar",
+  "size": 21262469120,
+  "sha256": "4170f39899c5e87a19c7f378d4d8f46cc8f033129a27d7157bc558d74d3d2659"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/0-123.tar",
+  "size": 21379778560,
+  "sha256": "177e92d703a84a571bf5bbb47384ce40711b09643702184641aac49006d1e17f"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/1038-1171.tar",
+  "size": 21460408320,
+  "sha256": "fdbaba5ab3b5afaabe39a578142dff640a4d7fd6ab0785ac570296878f98c779"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/1172-1305.tar",
+  "size": 21473976320,
+  "sha256": "700e523d6a75b42aba04b80d3c9a36a8108df6b3da63ce2d072c4607e081f12a"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/124-258.tar",
+  "size": 21381683200,
+  "sha256": "bb1b94bb26b52a0ef9eb70f7e6b470ab61120ebf75e87c6f113bd6ba0ebea050"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/1306-1420.tar",
+  "size": 21326960640,
+  "sha256": "c68d2b1d303dc2ce7747f2cdf0d73709ab00385738c54f51ef2883d1a9b04fe5"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/1421-1541.tar",
+  "size": 21414359040,
+  "sha256": "5c9eccea33629ddeda6b669b20ab80817cab48195616547137eff0e92faf61d4"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/1542-1654.tar",
+  "size": 21438842880,
+  "sha256": "7caaa97ad41e9ee1b4fbd96ced0621b2a02d6668cb0fc822e421dcf8e246b543"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/1655-1767.tar",
+  "size": 21327370240,
+  "sha256": "433a9126bd25854fa1ebb624612fe7d54ad15b0e6e407f42265c8e483bfd3d8c"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/1768-1888.tar",
+  "size": 21329664000,
+  "sha256": "e2348cd035e72e550b0ce138991b85d5b33cb2af80e6952092cb450bbd093702"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/1889-2015.tar",
+  "size": 21419642880,
+  "sha256": "00d9e5b55f4f262d0dcaaa4e114ad86cca117e66d1b9a0d1fe6d570ffaf767d1"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/2016-2126.tar",
+  "size": 21398476800,
+  "sha256": "29455cb91f03f9092d571edc0e3019f49367ec00aa4e465c876b031a9abf9b90"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/2127-2246.tar",
+  "size": 21390223360,
+  "sha256": "e2941919f3a74461f36b07c2529c2c0ea7b7b29df64fba879891ba13720f028f"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/2247-2366.tar",
+  "size": 21422684160,
+  "sha256": "d772e0af2fc5c9675921478e20490ec3528ea4a25f346b03e0f3283c4281af19"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/2367-2479.tar",
+  "size": 21322291200,
+  "sha256": "a70e0f466e35188c02e522caede3a35b26cb90276fd2adeecebd0bb2b90bf5ba"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/2480-2596.tar",
+  "size": 21356103680,
+  "sha256": "9db2bc371c4b6ff6abba0fd447852a9d6de27a083cab7f676ec9141c9c97e3ed"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/259-387.tar",
+  "size": 21379256320,
+  "sha256": "ea26659ceb5af06192cde9abbbd153f4629831a5b8b881347a2df298161a8d60"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/2597-2707.tar",
+  "size": 21301299200,
+  "sha256": "90b8a7a36ac00da833340bc3d7597d7666adcc2e39b56bd4d715ce97bfb1dda4"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/2708-2812.tar",
+  "size": 21260236800,
+  "sha256": "866ac820325653baeea15fb0c9b376bad8003dec6607b8afd5fb1cc6bb16407c"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/2813-2914.tar",
+  "size": 21368985600,
+  "sha256": "e4ab68a557cd4fb95a5c985eab133562918d78ae54a30a8c95b05c8c0df50e4a"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/2915-3028.tar",
+  "size": 21474252800,
+  "sha256": "89cd73e0f8f807297d933d3290c97dd8d25cae755a0be94239aad8a56741ce13"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/3029-3146.tar",
+  "size": 21396592640,
+  "sha256": "699dd6d154598d724045d91141a7f38f23370753616386c4faf4c190523f57fa"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/3147-3260.tar",
+  "size": 21390520320,
+  "sha256": "0819ca2b6bc47c875d8ce19ccb332529e7ed03a2163ce63d5cd1279f79787644"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/3261-3369.tar",
+  "size": 21409392640,
+  "sha256": "a23c8a59c4996b4b07986f33eda0970aba39c83e5004955bdd109cf972b9169b"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/3370-3475.tar",
+  "size": 21354383360,
+  "sha256": "5ba797a919db41105b141d7ec30bf7c66a23f0cc72fb5710dbf88b0b4fb3173c"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/3476-3598.tar",
+  "size": 21366118400,
+  "sha256": "ce5d7b668db314d7d3ae56bb2f26dabefa7a5fc69c1c9ed3d00413577562ec46"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/3599-3727.tar",
+  "size": 21360435200,
+  "sha256": "3b55e9ffa6de291892d9acdd5fddd3b133af4317b1313592e53cb488be5a3078"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/3728-3848.tar",
+  "size": 21399685120,
+  "sha256": "2f8bcd95765c6e02feef9796e2d2de3c5569cb09e0eb9c7964dc82fec420b0e1"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/3849-3978.tar",
+  "size": 21338890240,
+  "sha256": "02ec92daf2b83f601ac4c480538e50f345a2b5a7c74afaa1c1a2ea5067a633f3"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/388-514.tar",
+  "size": 21335470080,
+  "sha256": "44aa704883f3dcb8a39eec96fb3b1ec8ebff4303350125fdd9015bf22b6fd994"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/515-644.tar",
+  "size": 21436231680,
+  "sha256": "207f7c9b5089c4dd8a2cab170c90447a20ef1dd83fc27aed55d233d93b1fcfcc"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/645-774.tar",
+  "size": 21334548480,
+  "sha256": "5a0c8423c537e9672479ce0f2cafde06ecd03b15c3dbea5f5002450e1655b81a"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/775-905.tar",
+  "size": 21354393600,
+  "sha256": "e9abb13c8478f6def12e4d39f16c29233ec068b01377c08244f830332f2ca13f"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_百事可乐（递）/FOURIER-GR2/906-1037.tar",
+  "size": 21410641920,
+  "sha256": "229c8e9f3df16101c8756d6d5c157e5d074e3168258a73ba6a1b32d946413e39"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/0-77.tar",
+  "size": 21261363200,
+  "sha256": "0f8178381d3247ae53bdbcd0bc1906d42cc6da7417c535e9a9530879bd9a6003"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/1021-1105.tar",
+  "size": 21363240960,
+  "sha256": "1bbccbd7ad5a5a9013f53dbf3e5eacdd3bb73baf2013b66a4ed3fc050c436a3a"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/1106-1186.tar",
+  "size": 21355335680,
+  "sha256": "ece7d5e487aa4e0d11d3ea903fccff6983704b656fc8db57cc0dcfc897404e01"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/1187-1276.tar",
+  "size": 21452247040,
+  "sha256": "56a99ab28737c370358094af10c096c5c8a105da98df19b3ba6cbc921204e182"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/1277-1349.tar",
+  "size": 21376552960,
+  "sha256": "3e2faf622babf2a3de9b27b121e5c3886aa43924b54a1f7189d71e704386cb41"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/1350-1428.tar",
+  "size": 21296855040,
+  "sha256": "56ac0fe590ba8c6b89d864da6505637c5baf4e1133c69c165e83ac76b1c04300"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/1429-1519.tar",
+  "size": 21312081920,
+  "sha256": "42e665c544e2343aa98baf92390b53a5d8f1fda6809c007b34c1e82f248b2083"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/1520-1609.tar",
+  "size": 21357977600,
+  "sha256": "634f5b8b4bf3eca0118007434a088527eecb04f0583ca36185037b9fe6331016"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/161-236.tar",
+  "size": 21353175040,
+  "sha256": "2287c7c21cd4c29ea22e7f24125b8cc4eba8b9041f8542b51b9f6122e3ade629"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/1610-1696.tar",
+  "size": 21316618240,
+  "sha256": "ef94069b352321b8cc22ebaa6b54c3a947d82f80fb04cd123624f063629d2b48"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/1697-1783.tar",
+  "size": 21446686720,
+  "sha256": "5cb91623d1a0134442b56856c2f09e575ca4c546b6f98595d1ac067eb8dd7095"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/1784-1869.tar",
+  "size": 21280727040,
+  "sha256": "6e5052708a5922f1a916938f2bb62c9991f0507ce2df64052949bc4e4d891754"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/1870-1949.tar",
+  "size": 21331333120,
+  "sha256": "1244eb88c2e4ec37a0bd5f3e9569dd5ddae82b5002ffcd99eba0c8b79174a3f4"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/237-313.tar",
+  "size": 21390233600,
+  "sha256": "5ea67657ba6ef7bb5b21d352010bc736b06ae95c6b3be120b243a203e2767885"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/314-394.tar",
+  "size": 21277655040,
+  "sha256": "dbf1723202fdc0003e69b551660d7e96623b06327196730d1bcad894739dea74"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/395-482.tar",
+  "size": 21390755840,
+  "sha256": "c062f4f942579c3fe470c0ab17dd9b5f5e431e4156b9f77a1e5afcf68eb7e408"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/483-568.tar",
+  "size": 21392005120,
+  "sha256": "2fb58c0a377e2e8aae2e22e3dddb4c849d834ddd40a7b5d8b4ac2168994479d8"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/569-653.tar",
+  "size": 21374556160,
+  "sha256": "e640c664203e97a784b92ba760d7460b9d65629cf03477120456699b1d16a92d"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/654-737.tar",
+  "size": 21368360960,
+  "sha256": "d27b84d43142502417b1ccf73f93fe3689eb4f6afa97f8fe8f81ba3b63436e5a"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/738-810.tar",
+  "size": 21359646720,
+  "sha256": "9a81677830d8a109106220b7846018c633f89fa1be3caa359db0101c0acefadc"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/78-160.tar",
+  "size": 21386680320,
+  "sha256": "8a20216f8c3d6006e0c8586e297b92d7b214fd92b1f48d77a8b5d51df2985a93"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/811-889.tar",
+  "size": 21453762560,
+  "sha256": "6f750ac9dd993784029636a8e3957c4b4a3bff18d4e75bf7d75c45b6c5442a79"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/890-951.tar",
+  "size": 21334845440,
+  "sha256": "b9107abe33820daba3368de433a708727a795549838fa4c371bb6280f6636e82"
+ },
+ {
+  "path": "v1.0.0/咖啡机/QINGLOONG/952-1020.tar",
+  "size": 21461063680,
+  "sha256": "974aadbf9dbdf07c3fe8c523b124894756bb1e8414392a22b93d63d4c885fbb4"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/0-93.tar",
+  "size": 21472184320,
+  "sha256": "c7cbfbf6b1420df396d14c15f1ea4b5b3978a8e2742fb13ce1c3eeb00cda1940"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/1000-1112.tar",
+  "size": 21450229760,
+  "sha256": "f31c5969d34c39534f67181aca09452eadfb561f8ad1dfa40899541eae6c65a5"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/1113-1249.tar",
+  "size": 21392158720,
+  "sha256": "bbacc171017b33f6db73fcc6d41765edd048b4ef949c0ff03c1eaf80becb57d8"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/1250-1382.tar",
+  "size": 21402634240,
+  "sha256": "21606a53e5e075dc4436b77151db336c560aec4607431d6c2b056ee9f75ea0e1"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/1383-1525.tar",
+  "size": 21386731520,
+  "sha256": "22aef41e368881f945f82d9da39a8aedae4bb850bbce8c4f0a2a589f1643701c"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/1526-1666.tar",
+  "size": 21428910080,
+  "sha256": "9d9e1017bc0564cb13f1f6fa8d630be93fab18b2a2adbb1224e2df664cd9ff2e"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/1667-1821.tar",
+  "size": 21430763520,
+  "sha256": "da8a7c37573495785a7b14a9ca77dbf4deb2759a48ae77f5a7dce7433f38e055"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/1822-1967.tar",
+  "size": 21446420480,
+  "sha256": "8c87827e9c79f9cbf9f2266b94f4ab32ff7f97735660cde76e43db81dae18759"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/183-278.tar",
+  "size": 21451591680,
+  "sha256": "f87bb9a611a6ea56589f50979e175be4bb528b455a46cb41946b1bd2a4444aa3"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/1968-2103.tar",
+  "size": 21337712640,
+  "sha256": "77962e7997448839e8e8e08b49c622655675519540b4d5883841afb3ca35b5dd"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/2104-2239.tar",
+  "size": 21337671680,
+  "sha256": "098d9a3900ad1f950acd01de1251082b186f6ef131f0cf269cc8bb2ceff33caf"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/2240-2384.tar",
+  "size": 21462466560,
+  "sha256": "22d5ddaa8c77e07c675df235aa6592d6cf62ce7008e88be01d12d49d61f8ed15"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/2385-2538.tar",
+  "size": 21454909440,
+  "sha256": "211d59c16e90a4f65a91e0b56e81abc307b97ee219844690951ca32b44cabf4e"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/2539-2700.tar",
+  "size": 21347973120,
+  "sha256": "6de21e8260b254e2a10968a8fbdb0120c2397999cf8e15b29dc204417c05cee1"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/2701-2859.tar",
+  "size": 21390745600,
+  "sha256": "0755e95c9ff91332756582556e3104b4b9eb7bce74269a8b0564193fcd82fccb"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/279-387.tar",
+  "size": 21418280960,
+  "sha256": "baac10e20043ec58c266c796380d2e060bfcdada8857fbcc41c7aed1f085dc9b"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/2860-3018.tar",
+  "size": 21345372160,
+  "sha256": "9211f8d987ba013302cc8aeb6f82cf61bbe15dc6baed930369e8b59f8b30f8dc"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/3019-3172.tar",
+  "size": 21376573440,
+  "sha256": "76ce50c1a0ea9a672a12263885dccecbf76cda6682f43a24beacd16f5455cafc"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/3173-3352.tar",
+  "size": 21441638400,
+  "sha256": "605c6ec0eef8b44a0612461cc3f78548f3f213e82b8477748fcc3fab2314e4ee"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/388-503.tar",
+  "size": 21367541760,
+  "sha256": "0037d839e67b9c66610a31bee68f103f1a8aa605d51490464fc7fd22ae81dc0f"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/504-625.tar",
+  "size": 21296875520,
+  "sha256": "0de15475cbd973f1f35f3e2401c4118f8433c094a862a8cda4838accd4344e3f"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/626-743.tar",
+  "size": 21341368320,
+  "sha256": "5ac97116e375be4ab5385b411d09ab9dfb99b4ccefd987c9beffefa671bab0d3"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/744-864.tar",
+  "size": 21346222080,
+  "sha256": "f878f02a9b6b58d58ec4c37c5e55e5a52ddfb3f64838601746e5dac75d860494"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/865-999.tar",
+  "size": 21466685440,
+  "sha256": "a41715cce4386d7177303407c8bad7e645f265a3fddfaadf0412033e65b927b4"
+ },
+ {
+  "path": "v1.0.0/放杯子/FOURIER-GR2/94-182.tar",
+  "size": 21290055680,
+  "sha256": "2c3e5d9c870dd36ea4c182418fa8db0baf9c192b1ef6fe3f90b688cfb8086fd5"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/0-142.tar",
+  "size": 21379696640,
+  "sha256": "bb1323d05ee9fbf825e33213dad3d0b73d0286152ec4c815fb0ec08d09fd9d38"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/1108-1228.tar",
+  "size": 21419274240,
+  "sha256": "b9ca69904cfe130cd3c558a56fdde7e8cc59439addb967fa7592cd27411625e6"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/1229-1353.tar",
+  "size": 21423902720,
+  "sha256": "5a47813c49b5a4e660ae8a1885c865b1cdb32be4348af87a38350c52e53a627b"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/1354-1485.tar",
+  "size": 21356933120,
+  "sha256": "818a1170c275422f12d703f6d735945c3bfc590447829f0fa56c787d65eec687"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/143-289.tar",
+  "size": 21451212800,
+  "sha256": "62b53153905b497b5220ee0acec16164de908580c9576e807f19779c5e02e3bb"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/1486-1621.tar",
+  "size": 21408573440,
+  "sha256": "a2ca50e739036b5325558560e8ac7ca3bda57bb883b56570d3d8ef2378990fd7"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/1622-1753.tar",
+  "size": 21419141120,
+  "sha256": "3c0b9abba1839dd2a0691622a52be7832eeab820f0f7f50e29845650b76e2321"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/1754-1885.tar",
+  "size": 21343109120,
+  "sha256": "b02dd94ac721be761e6cab7bb3f5bce315d0980cb08b78da8f9df4af97b42524"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/1886-2013.tar",
+  "size": 21452206080,
+  "sha256": "13cc38b9f4666ea67c201e182b169a100069ca1f13c1322ac82adc745e99851d"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/2014-2145.tar",
+  "size": 21420308480,
+  "sha256": "080aaef545db2deff42e2eb0442cb4f3690f2f21ba7784f41804734e38778e4e"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/2146-2271.tar",
+  "size": 21411215360,
+  "sha256": "a995d54979fe7ac7e092f38e85b43c5d6efb18ceef3e4d1280ed6daa4e679a91"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/2272-2402.tar",
+  "size": 21463920640,
+  "sha256": "8ea479784a5445cde2899612f61bf4ec76f3061ebce5a0289c792fd1c6b357ec"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/2403-2532.tar",
+  "size": 21376798720,
+  "sha256": "3465c6fb2f78a94179017ca2206b0a482ac28b21da235c74f0c77bd776a77744"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/2533-2663.tar",
+  "size": 21429442560,
+  "sha256": "ef6179997c83546bd20afb55d07ab92944968dea9287438efb86ce7bf8b9a4e8"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/2664-2792.tar",
+  "size": 21441331200,
+  "sha256": "d094768010061c9e5200a446bea2de6f439020b95ebd5b49c476ddef415ca3cc"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/2793-2921.tar",
+  "size": 21367101440,
+  "sha256": "3dd86e949040440ede6386799ec069263414c24ccd63112b74c81c4dbea73b9d"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/290-435.tar",
+  "size": 21449420800,
+  "sha256": "dcb0a98f0d9bef102446fe06b1c49a71378759a9c7aff5b9a0cf6377e4803665"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/2922-3050.tar",
+  "size": 21474181120,
+  "sha256": "495fedc1d0c0689f11fb001052324fc64e330d9594d70874be83308fb37cc8ce"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/3051-3187.tar",
+  "size": 21472440320,
+  "sha256": "2dc9959c63c8ad83bfb83e345f71d114a802c5e3bd5243a3b9b96e85458dd237"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/3188-3321.tar",
+  "size": 21400166400,
+  "sha256": "e054a03d235d75b54bb4874fb31215f3decadafa79f76a830966b2c2563592b3"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/3322-3454.tar",
+  "size": 21403156480,
+  "sha256": "e54cb9c970448c355875d3d3501661e07230c93ceaa15c005fedef5ffd065b91"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/3455-3589.tar",
+  "size": 21410580480,
+  "sha256": "44c372e0375e3c78e97278f3c9a1e03b082ec0a0093b9b44732b1647d537aa2f"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/436-587.tar",
+  "size": 21422417920,
+  "sha256": "549a9c7a1b3f35a02bca8099c95975d18adec86fe3afe988de5c2dc1196ada56"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/588-732.tar",
+  "size": 21378293760,
+  "sha256": "27ca9b6ee6db2787561b479ca5f0aadcc4c6a8723c5bf359319821be5dd22633"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/733-867.tar",
+  "size": 21428981760,
+  "sha256": "b8278161a47dfd5385209834748042673f38613f4273ebda715c052af4b08a16"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/868-989.tar",
+  "size": 21413560320,
+  "sha256": "285422c5901c25cb71782501d6c2a7d373350230e5a6409836d8058eee6a0296"
+ },
+ {
+  "path": "v1.0.0/食物拾取（玉米）/FOURIER-GR2/990-1107.tar",
+  "size": 21436846080,
+  "sha256": "212679e87fd45e0949139d385e0c4f2559bf7a80c8b03d62a69eeb21e57b3996"
+ },
+ {
+  "path": "v1.0.0/电池装配/QINGLOONG/0-84.tar",
+  "size": 21472983040,
+  "sha256": "d5871f89ed2fc754ed3ae3be777d168830b9c78e5f24cbf49fc020299105c9f2"
+ },
+ {
+  "path": "v1.0.0/电池装配/QINGLOONG/177-267.tar",
+  "size": 21329367040,
+  "sha256": "3d0239b65d0c90478dabcb23e686b60bc571d5ee28500c5304414cfc0ebdfb52"
+ },
+ {
+  "path": "v1.0.0/电池装配/QINGLOONG/268-360.tar",
+  "size": 21375928320,
+  "sha256": "26cb51ed90d0eb8bb0707d62b34649ecb175d40fb1edb8d4e64ac7f86141d7ac"
+ },
+ {
+  "path": "v1.0.0/电池装配/QINGLOONG/361-429.tar",
+  "size": 21404928000,
+  "sha256": "80d2c2a4ae0fbc9344d985ade083caf9be43a2d9a084b325329ab8df5d0597ad"
+ },
+ {
+  "path": "v1.0.0/电池装配/QINGLOONG/430-501.tar",
+  "size": 21411758080,
+  "sha256": "41f282e4ca2e6831f2d40bc41e73e94493751be89986bbdd9dbd8fd4abe20686"
+ },
+ {
+  "path": "v1.0.0/电池装配/QINGLOONG/502-580.tar",
+  "size": 21323704320,
+  "sha256": "b3e654c19c69f675291d24a1a4fb99b15de2d2679b98fca2983556c4c1ffa89c"
+ },
+ {
+  "path": "v1.0.0/电池装配/QINGLOONG/581-667.tar",
+  "size": 21356820480,
+  "sha256": "6d96d82f20bae0ec60efd4938ea59090c6db12ef9f9ad6414604eed6c0443b71"
+ },
+ {
+  "path": "v1.0.0/电池装配/QINGLOONG/668-757.tar",
+  "size": 21334241280,
+  "sha256": "96be037a644636bcaf3246bc1705d2751d510c93f8e637f417e588994bd8e224"
+ },
+ {
+  "path": "v1.0.0/电池装配/QINGLOONG/85-176.tar",
+  "size": 21248419840,
+  "sha256": "f13b834ab63aae143687fb5fe621850d85c75e13121ada19bfd25a2a11626f85"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/0-95.tar",
+  "size": 21385410560,
+  "sha256": "e6f34f225a8cbe42618c7020953c8484ed004d0079f21305cb00ad9477a998ab"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/1056-1179.tar",
+  "size": 21469859840,
+  "sha256": "e221c7c09356064bbad9336194fbbde0d66e696ba1d7165dffccf9fff27b0b0c"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/1180-1303.tar",
+  "size": 21320058880,
+  "sha256": "a2a841dcebbb4cc940ddf44eed62b1bb463322967329cf31d93ef31b537cb486"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/1304-1418.tar",
+  "size": 21288273920,
+  "sha256": "2882b13e99afbae732c98be25185a6c1e2145d66d565cb96e2b44367dfa6fa85"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/1419-1499.tar",
+  "size": 21169336320,
+  "sha256": "c32fc27d0c9357db722d28785eb1b6099c18ac392bc23985240b5bab3762a7e2"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/1500-1576.tar",
+  "size": 21406074880,
+  "sha256": "2acc1f0433cdf537c90443dee671324a0f81886dec7709e2fd79a56bfdf6f94b"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/1577-1657.tar",
+  "size": 21417205760,
+  "sha256": "2bd12c8c06cc6f2e274a642ad08d3f3201903743f441beed2418fedc09e3ac20"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/1658-1736.tar",
+  "size": 21447434240,
+  "sha256": "a3c5ec361e234a1e9fb6e54fba319988476b99472ca308ad73d9b9e050ca5ae3"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/1737-1821.tar",
+  "size": 21458022400,
+  "sha256": "e3cd3f8d37e5f637ae2ab039f9c600f6a0a73949ea004b6c85d8c2816b2d2143"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/1822-1907.tar",
+  "size": 21323356160,
+  "sha256": "7e20096d06786c6d22127ec5087d5a4284f2716ec5a32ab05fa1d5877fbdb95e"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/1908-1991.tar",
+  "size": 21327564800,
+  "sha256": "933343333ba67a999174e776bcbdef59b3a75700dae15eca41d1465680bcda5e"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/197-293.tar",
+  "size": 21319485440,
+  "sha256": "01545fcc512807ce3de271720b85a9f7aa4696a6fbd94d893ed21e5cbebe8009"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/1992-2080.tar",
+  "size": 21296967680,
+  "sha256": "55fad380be0cde49eaca90b329c2a4d75370ef2d44c06a76b69365c2d66472f2"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/2081-2173.tar",
+  "size": 21404323840,
+  "sha256": "65d416a30500f04a00cf8a9c15146eeb62b7478fb1486104d25fab84761f92b1"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/2174-2278.tar",
+  "size": 21459415040,
+  "sha256": "1b209b9de70e527cc2c18dbeaa3bda499d0a24aae3767173ed1193710eedaa24"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/2279-2395.tar",
+  "size": 21396869120,
+  "sha256": "f203a2fab7dd52fc25bd1ad764284b4f405414c7532d2650b854ffd28c6933ab"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/2396-2519.tar",
+  "size": 21443645440,
+  "sha256": "3b479478ad55a8d40d9cdb042634bf4d00d00ea0864b160c52438c86a9c4a128"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/2520-2628.tar",
+  "size": 21431674880,
+  "sha256": "b6a7cfb1a6ea027576c73bad1b12ee05f853fa9356d9d301166835d7822ddddd"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/2629-2734.tar",
+  "size": 21410529280,
+  "sha256": "cea72e244211f60b929abea8cd253be0eeec565eb69d7eb3d6a6f3a9850ae5a0"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/2735-2845.tar",
+  "size": 21401425920,
+  "sha256": "363ee3823169c844cc4fcd8346e17a813a1e3f87b05ea6230fed302e0872ddde"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/2846-2953.tar",
+  "size": 21441740800,
+  "sha256": "ac933c2f4af09ce67ecac425889584fa0f77e459801d0c1d5a37c26a8124fffe"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/294-391.tar",
+  "size": 21455667200,
+  "sha256": "36603e9032b2a8523ad4c8237e91726cda5fe769be2d5e1e070bc18a7a10b9e9"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/2954-3063.tar",
+  "size": 21423482880,
+  "sha256": "bce4e08ddfa8446dbc4f5855494f37f1941b0317bdde28d9794856556b6a172e"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/3064-3159.tar",
+  "size": 21370869760,
+  "sha256": "1b08a457438614c1f47a1b6947b1e5b2e1539c21768c8eaadf2f5d175f35d12b"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/3160-3250.tar",
+  "size": 21251829760,
+  "sha256": "9d4c3f76ef848865bb3d531ff6c19722a092f097672317fcba48e951b062857f"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/3251-3339.tar",
+  "size": 21362851840,
+  "sha256": "ae70f0e32ed720812ca6a5f322e557b11ed400036bcabb4e7e6b60b4c5235920"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/3340-3433.tar",
+  "size": 21254400000,
+  "sha256": "4d7428a154cb99942cbb3b1d15bd15b84f95709f294cf7f68333cddb6e995ed6"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/3434-3533.tar",
+  "size": 21403207680,
+  "sha256": "60981bd7f0fd8af1265a45ed117f002185c7510d5937b1aa3ab1211df2a4075d"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/3534-3629.tar",
+  "size": 21457336320,
+  "sha256": "be76f1a1496018eab8f21fc6f74dfc187918a9e07a8f9dcdb6d1157652afe235"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/3630-3726.tar",
+  "size": 21240227840,
+  "sha256": "79fa1e198cf0ed68925a994d4e237684ee575565d12f744a5969961ff34f6706"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/3727-3835.tar",
+  "size": 21222082560,
+  "sha256": "f91feeade9bb5aaa04427c4efacbe2c597ed667d2b96845d39db9d1df30dca40"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/3836-3959.tar",
+  "size": 21407600640,
+  "sha256": "35939f54d863afeffdfb09b24a6ae5170fbe137e8b1d26c13d4dfd3f7205c234"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/392-498.tar",
+  "size": 21331773440,
+  "sha256": "954e972800204298f1fdc84518e7bde70bdc8c664b20994f8dc3f0cf1d0c375e"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/3960-4074.tar",
+  "size": 21358254080,
+  "sha256": "4c54633be692484a720f08052a435158875142b41113885fe1ef1831bff4a0e5"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/4075-4178.tar",
+  "size": 21288939520,
+  "sha256": "a44b76e403fd2d7a3c322a6d8c59b8cbbe23a2089308ac716f41907fb43d268e"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/499-612.tar",
+  "size": 21249710080,
+  "sha256": "2d772e2e68a8e87dc5e70f5e1c335c6294637dcffacaee0ead3804a2fdf1262d"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/613-717.tar",
+  "size": 21338101760,
+  "sha256": "b245dd3370a46f69a8b889d568840545e3a7da26e73633aa62f3cb42be4a02ea"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/718-820.tar",
+  "size": 21288704000,
+  "sha256": "c5ab8f1e696730843c9a5b6f22b2c6d85a3ffa1562feea8f60fca167b0184810"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/821-937.tar",
+  "size": 21449461760,
+  "sha256": "a78e889cf0489b3aa09e00509be586e71923f971ab94462f6c3ebc523338f332"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/938-1055.tar",
+  "size": 21459322880,
+  "sha256": "bbdde5cab911f56600f4e6d82d8b7774c303ec29b672914614c17e054f0dbbf0"
+ },
+ {
+  "path": "v1.0.0/双机交互_传递饮品_元气森林（递）/FOURIER-GR2/96-196.tar",
+  "size": 21418270720,
+  "sha256": "69b9e6ecb8905342a8579e100eddf604f5723635ea07994547850213051222d9"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/0-86.tar",
+  "size": 21272862720,
+  "sha256": "bfbe9c85b640885c186d46dd0bc00e340541563e93046d32c8061fd50c74f120"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/1044-1130.tar",
+  "size": 21407129600,
+  "sha256": "70f4775adc96af4ccc4cf9b7095d63fd4031d60757646eb214fb45e36c2c4eec"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/1131-1216.tar",
+  "size": 21340395520,
+  "sha256": "5c44e99618adbd632a91e1afea3bce207c1f958c3ddd2d832cd597e73748024e"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/1217-1303.tar",
+  "size": 21418670080,
+  "sha256": "c28b46bbc4a473869de1b02e3b6a956de778a6ad09e7537835f583ef94673fe1"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/1304-1390.tar",
+  "size": 21447055360,
+  "sha256": "0963acf90570a5fb1cc125e60e7b2fb87601e713da9aa3e49d5c615306afce26"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/1391-1477.tar",
+  "size": 21459159040,
+  "sha256": "fb7b959ba0d847e869290824ccc73d72d2e2750076940518b117f8ed8849175d"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/1478-1564.tar",
+  "size": 21336064000,
+  "sha256": "f90b2b7f942b5f1b386dac65aa61d443eb169e69e9277488ee7a4017490d7a3f"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/1565-1651.tar",
+  "size": 21295810560,
+  "sha256": "775e3f7383ace2cf8596c22691f7ba2c4bdc7a7df47bc1951eceb50d9d3a2eaa"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/1652-1738.tar",
+  "size": 21385584640,
+  "sha256": "57d29401f1194b66ad46379aa00e7978a878147fc690f786c7b689d7db11e5b4"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/1739-1825.tar",
+  "size": 21290639360,
+  "sha256": "73f4d6d51c338a25dde7256117fd258888cb81a9b46254b66e2c179fd1ecb795"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/174-260.tar",
+  "size": 21380229120,
+  "sha256": "d2bc261a2c4baaeea2a4c7c62261d2f1a662a60c0cda8bc39b80340635bde63f"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/1826-1911.tar",
+  "size": 21304791040,
+  "sha256": "06a1fa159259eb8f2fdec872cc8822fb3b5be40be8c0b44fe934238a85f3faf3"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/1912-1997.tar",
+  "size": 21421127680,
+  "sha256": "f1225d24202c7977c757569fdf9bb31f3f8084e84efe25facb5bc0f739af3fde"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/1998-2084.tar",
+  "size": 21339013120,
+  "sha256": "fbcc65fc285b792c55451af0ddc0fc9176deb6a2ed22ae9b5bebd7ae03518c69"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/2085-2170.tar",
+  "size": 21259970560,
+  "sha256": "4772c18c80b57e5284cb9dd1bc1276ac39f3ed04ef728efb90c2f4e3f321410f"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/2171-2258.tar",
+  "size": 21402767360,
+  "sha256": "e9cf7f5c1b38b940565f45ecb04b349e5d57d660dae3247f31b32cb4ea131c96"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/2259-2345.tar",
+  "size": 21380259840,
+  "sha256": "e37319896e809e8d489ac72d1b05fcc6868414c1f34c7c39ae30fdf510109a3d"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/2346-2432.tar",
+  "size": 21473320960,
+  "sha256": "23574546f38c9de904c1db8de97af426261425e4f534c4ba6393087af27e87dc"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/2433-2519.tar",
+  "size": 21414195200,
+  "sha256": "6dd0b90650304a80eb07440b2e5a3bf9c347667c91ed120239fc4a94f9e2956c"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/2520-2606.tar",
+  "size": 21393336320,
+  "sha256": "e4d68a195f9431abc49725b2e6d8aeb78842036d5a316f978c2bda23054eafc7"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/2607-2693.tar",
+  "size": 21385451520,
+  "sha256": "0d9537a150c0c636a4ecb00d58ee6ef0f725b1092e79e2844e51c769e3429667"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/261-347.tar",
+  "size": 21443123200,
+  "sha256": "036342db9e13b3d5529b25f352014b0b141bbf5a8abc0c36f2426577c1b5e2ba"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/2694-2779.tar",
+  "size": 21245900800,
+  "sha256": "ea7608255dc5deb2663e28d8211be26415b1c1ad4a9b7acaccf13578018c0a62"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/2780-2866.tar",
+  "size": 21364101120,
+  "sha256": "29d7f3b9e39d3719fd2dd820c656d078d332799a57565f1e78f239cfdef1419b"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/2867-2953.tar",
+  "size": 21318318080,
+  "sha256": "afc6f46f71a49fab12e9d5c07fbc4c76225f4d86b469035d4af0fc0bda2e4d2e"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/2954-3040.tar",
+  "size": 21287372800,
+  "sha256": "33764c631bb15acb83d3170b3f5f24f200ef5cad78fa753d2aa01f7b4995c0dd"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/3041-3127.tar",
+  "size": 21382850560,
+  "sha256": "b95f088a514c30389feebff2c269f9a6fa63813ff7e0ed82b11cbb7eb6b0f170"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/3128-3214.tar",
+  "size": 21299517440,
+  "sha256": "3c5cc125c7c12efe99fc3d208d0ce6b769e0f7a6a404d5a7481bf80c712500a3"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/3215-3301.tar",
+  "size": 21377505280,
+  "sha256": "3c6f24cae27ed174b8b6da5345987dc52680fab2bf8748cddef70bc889686dd5"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/3302-3388.tar",
+  "size": 21269493760,
+  "sha256": "d5f707cb50c152ddb9caddcd5ed25322792441beff6534dc0018a9e35168a810"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/3389-3476.tar",
+  "size": 21470740480,
+  "sha256": "ab8f25c308235e00bd468bca9846efd0317b33437ac3411efcd70cb9c034212d"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/3477-3563.tar",
+  "size": 21345341440,
+  "sha256": "79e694e8f7024affdea7da0ebb73bdad3bac60c7691b980b5c366e95b65adfe6"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/348-434.tar",
+  "size": 21317447680,
+  "sha256": "fea9c5ddd9403c1efe1ab390b3f1c24279bef0ac0fb26bbfd3edfe29bc690578"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/3564-3649.tar",
+  "size": 21261998080,
+  "sha256": "54e58fe98ea532eca89f9dc41395f93c1bfb218b92b72709190192f49e32f5e3"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/3650-3736.tar",
+  "size": 21274726400,
+  "sha256": "ffa03f397e7b316d0cbdf88377ba5e3a7d245bcc8ad4d6c2e267df3e5776516d"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/3737-3823.tar",
+  "size": 21370214400,
+  "sha256": "ab049ce6104dfe9822ddfc85cfc6f1f40210bdf4794965737439f0ff6a0d245b"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/3824-3910.tar",
+  "size": 21345505280,
+  "sha256": "98e57df29b133bd23640a15ad54db775f8e28fbccbffae81208d3e4b1e9e887c"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/435-521.tar",
+  "size": 21279242240,
+  "sha256": "58cde6818b44a1db510d73b451bf808e08fc78b2db54cf70a415a9ed907d685e"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/522-608.tar",
+  "size": 21382092800,
+  "sha256": "c5406ff89592ffca471dd81669202105def5dc91fa3d86b1ef924cff5cb59d36"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/609-695.tar",
+  "size": 21435310080,
+  "sha256": "1d47dd8e4dbac63ab2711236c9c8759c9e6a4a1f3e4a59697250d60cccc700d0"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/696-782.tar",
+  "size": 21430937600,
+  "sha256": "52bba28237951bb2472cee229939b4758f9d4b16b9db8ddd23fc2d30a7277e87"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/783-869.tar",
+  "size": 21415168000,
+  "sha256": "de01b019b6988395cb54f9340b2e61085b28deb31bc7ff6a9b37932849f2bed5"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/87-173.tar",
+  "size": 21429309440,
+  "sha256": "fa3f0bf55d551574ad08673dd0170f4b4a4d1ef77318a15ee665e157d01730ce"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/870-956.tar",
+  "size": 21325783040,
+  "sha256": "2a6621a00d62215a5858872dab3d60403483de6d91e92122d60669d1bfd72a79"
+ },
+ {
+  "path": "v1.0.0/放置水杯/ZY-A2D/957-1043.tar",
+  "size": 21335132160,
+  "sha256": "1c3357d777922948ecf4664bf82e1b2b2563c7c3c22ffc79728d4561bcf4692b"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/0-37.tar",
+  "size": 21222440960,
+  "sha256": "1216f3ff625b63765de5a551d6f00fd378b4e7d1bb43be951a0d9f5836f66771"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/116-152.tar",
+  "size": 21422878720,
+  "sha256": "5c7330224d2fc8842b8d91c6e6e9354613938327705f102bcca341eb174f7f08"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/1211-1250.tar",
+  "size": 21457049600,
+  "sha256": "8a402d7d0047edd5327cfbbd6795afc0391326a215f257cc241ff054a6b8b237"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/1251-1290.tar",
+  "size": 21350891520,
+  "sha256": "fa4f46a2fd8f9f5cf9952175a3e3fd2dbaa1d85d1bd7c5a44ef94e3843dde7d4"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/1291-1327.tar",
+  "size": 21154160640,
+  "sha256": "492dd3175508bd3e8a7b38b9fa350dd575c9bf66de741b7b3da29b05e8430979"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/1328-1365.tar",
+  "size": 20988385280,
+  "sha256": "fa810c36953ef3c249bbde6724918bb242055d496734eede67d17e98ade17627"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/1366-1404.tar",
+  "size": 21015009280,
+  "sha256": "86b90ec772346497fbd15cc971f4a28d3d6b89dc3078dc726fd06e8e5d5c21eb"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/1405-1445.tar",
+  "size": 21058856960,
+  "sha256": "0b9a7785b2a1c25f07f7460eaeef16695d06807ff25e71c8fd3454c73d842ae5"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/1446-1487.tar",
+  "size": 21052876800,
+  "sha256": "5520fa3f2495c5ed94eda9ef79aa9c6a2e66ffcccb05136cb87d3845758172e4"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/1488-1526.tar",
+  "size": 21006612480,
+  "sha256": "2349b8e8838896547cd740607d2ed0872721b8e16af035fca68e0d8226e5474b"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/1527-1568.tar",
+  "size": 21223536640,
+  "sha256": "68e223ba8f5c4fb8c9b788bce2ae77f1231f876d33a93b27b68c4d6014476df5"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/153-187.tar",
+  "size": 21208401920,
+  "sha256": "8de9ca7765736f1c0b21d628c5d49210001a3bd75d22271583a27aef253dfc86"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/188-225.tar",
+  "size": 21319864320,
+  "sha256": "abdeb74195275a89600a5cbf84e5249db73c030c49f2bf9b420c9790ce29be9d"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/226-262.tar",
+  "size": 21220618240,
+  "sha256": "dd685f6d4764286250f7d9742d6d6848f04d42089ea689ab971f5a81187a9813"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/263-300.tar",
+  "size": 21182433280,
+  "sha256": "20d6f55b81aa516c71a412b8f77e91e001c1fc5e24d87e6496d855200deaf702"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/301-338.tar",
+  "size": 21095874560,
+  "sha256": "43ce5c77fc43927f4afb748f7fee364d33083419e6b7dadd8482e81e179655a7"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/339-376.tar",
+  "size": 21027389440,
+  "sha256": "a5dbd8c57a4309f3145ae7daaf7c40499f1458090e7c5eaa51e12209da64c981"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/377-414.tar",
+  "size": 21161922560,
+  "sha256": "d5721387ed0f535b43129daf9895552e998064269d5a24ec12151be1eecac4f6"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/38-77.tar",
+  "size": 21423534080,
+  "sha256": "f5c8c929a0769adc23f428c927495f1f7f24e806b520a043c5cba33f20c319ce"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/415-450.tar",
+  "size": 21095485440,
+  "sha256": "f3e335ab36cc4b80109cc4b6aa5b581e193685ba1671ead1c57fdc9851993b80"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/451-491.tar",
+  "size": 21112893440,
+  "sha256": "ad13059596611f978301ba4e9efc1e56ff50f9aada571848c5f703989a1188a1"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/492-532.tar",
+  "size": 21001707520,
+  "sha256": "9d75fa43c83d150f2d04fa62346fcfbd4ce3345938067d0d0b562378bb6cfacc"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/533-573.tar",
+  "size": 21439825920,
+  "sha256": "a62de4aa9d3ecc43b9070a80616303219a6af4289abc8427ca367c2065946cef"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/574-612.tar",
+  "size": 21253201920,
+  "sha256": "27840639667980c31a4b24b802df677ff7db334fe4b500ce9e307278afc2818f"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/613-652.tar",
+  "size": 21332367360,
+  "sha256": "18121c84bb6299c7b1386ec33e481a583ab1e4c43791bfafd970065c184ca77c"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/653-690.tar",
+  "size": 20853022720,
+  "sha256": "5f0e41986461e451e42bc3ee26b0a0a80843564ff9bcfe14ca321e5f782ed162"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/691-728.tar",
+  "size": 21456640000,
+  "sha256": "a8750084b8fe9744b56330baa0413b09df8850116f913654b84e2ad1954193f1"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/729-769.tar",
+  "size": 21313536000,
+  "sha256": "c2827f0ca25a8c5a69436a852e3554f3f6545ad57e837f7634be096e393c506b"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/770-810.tar",
+  "size": 21217454080,
+  "sha256": "b55e89e555b704eef69ee3f2e9ac7c9a0cf100437c9acced66b44f8ef066f8c5"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/78-115.tar",
+  "size": 21129912320,
+  "sha256": "dae7dcd2aed1f7113c9c9479aa3bdd76103a8589370112bba2592f0ec38c9301"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/811-851.tar",
+  "size": 21075804160,
+  "sha256": "b52e67287248c8a7b46d94c0c0c618d870e0acaf490c6306ea2c936f2392103d"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/852-892.tar",
+  "size": 21030656000,
+  "sha256": "bcf3f3520d328f9099fe1250b85031d8b04ee566f533f5706b08e7aaf53daa55"
+ },
+ {
+  "path": "v1.0.0/零食采购/ZY-A2D/893-932.tar",
+  "size": 20991252480,
+  "sha256": "39fa536c0c35ce3375e1a749fc648c4edc652254a192809725b093e8c4cfc2b6"
+ },
+ {
+  "path": "v1.0.0/抓数字游戏/ZY-A2D/0-60.tar",
+  "size": 21337077760,
+  "sha256": "0bf35e43b7ed7b373f878b1fa673b6813ff9de828e5f18e2ca29ddee694bf129"
+ },
+ {
+  "path": "v1.0.0/抓数字游戏/ZY-A2D/123-183.tar",
+  "size": 21186068480,
+  "sha256": "4029d23102724f25542850074627a29a2314c7a3e0a7479a70e3ac6da2e26177"
+ },
+ {
+  "path": "v1.0.0/抓数字游戏/ZY-A2D/184-245.tar",
+  "size": 21302384640,
+  "sha256": "31c783cb613dec490d137cd794e5851b95f93563a56923ffe9e7f0067ba4bf67"
+ },
+ {
+  "path": "v1.0.0/抓数字游戏/ZY-A2D/246-308.tar",
+  "size": 21278689280,
+  "sha256": "0002121fcca24676aa74113d908d338a928dd72756db2b8c28bfc5092496726e"
+ },
+ {
+  "path": "v1.0.0/抓数字游戏/ZY-A2D/309-370.tar",
+  "size": 21271971840,
+  "sha256": "4a2bc40dc100bc26aeac420046b549958cac069321be528792207e2320b4be16"
+ },
+ {
+  "path": "v1.0.0/抓数字游戏/ZY-A2D/371-432.tar",
+  "size": 21336606720,
+  "sha256": "c2d62de081d05a44a9102d5dc204b12226bcc8f26472aeceff99c40ce47a4959"
+ },
+ {
+  "path": "v1.0.0/抓数字游戏/ZY-A2D/433-495.tar",
+  "size": 21277429760,
+  "sha256": "3c1ac84591fa2d92205f720b15a461399e4c9fbe0d0b63939fe2e9d6a22415cf"
+ },
+ {
+  "path": "v1.0.0/抓数字游戏/ZY-A2D/496-557.tar",
+  "size": 21449482240,
+  "sha256": "68dbdb352974fe19e2117d9c2b0a9c7ff49bb50b3348027b1c81a429e28a8bea"
+ },
+ {
+  "path": "v1.0.0/抓数字游戏/ZY-A2D/61-122.tar",
+  "size": 21296619520,
+  "sha256": "4b38d7d86952102c5dc997548b44fd4a8755c17e591ae1c9dbfd48fe04472769"
+ },
+ {
+  "path": "v1.0.0/野餐篮收纳/QINGLOONG/0-117.tar",
+  "size": 21357342720,
+  "sha256": "c5f525abc2468a388d179dce58f024c6e72bf125f066e3fbc3a8ebefb5610e36"
+ },
+ {
+  "path": "v1.0.0/野餐篮收纳/QINGLOONG/118-231.tar",
+  "size": 21305845760,
+  "sha256": "cea749aea0843d1ac70b862ae9c642bda00c19f62419d72cbfef22582bf31f11"
+ },
+ {
+  "path": "v1.0.0/野餐篮收纳/QINGLOONG/232-339.tar",
+  "size": 21428674560,
+  "sha256": "8d6ae033894314d6e86a874d227398157889cae21e651fca618342c3ff3db74e"
+ },
+ {
+  "path": "v1.0.0/抽屉收纳/QINGLOONG/0-79.tar",
+  "size": 21303500800,
+  "sha256": "57a5ef36fb36370d92ccb0a1e133f75af1281eb90c0e3abe7d09dfe7fde55904"
+ },
+ {
+  "path": "v1.0.0/抽屉收纳/QINGLOONG/177-266.tar",
+  "size": 21298534400,
+  "sha256": "09eca7d412539c68ce4a022635bd65f45ab74e9fecee70fe733cfb169ea3b62a"
+ },
+ {
+  "path": "v1.0.0/抽屉收纳/QINGLOONG/267-371.tar",
+  "size": 21413457920,
+  "sha256": "a5bd0de8eac85b334e29b6ec08f02715548a62e2d80e4871b286de6f64e242f1"
+ },
+ {
+  "path": "v1.0.0/抽屉收纳/QINGLOONG/372-461.tar",
+  "size": 21356410880,
+  "sha256": "00cbc671457534f72710801d4a22b67bc473cde15c86d3036251bf4a1d4a9035"
+ },
+ {
+  "path": "v1.0.0/抽屉收纳/QINGLOONG/80-176.tar",
+  "size": 21370306560,
+  "sha256": "2afc627853def44a6b66f9db70eb9671b23b7b770b6ad79d1b0e842a648af9eb"
+ },
+ {
+  "path": "v1.0.0/盖果篮盖子/QINGLOONG/0-111.tar",
+  "size": 21402920960,
+  "sha256": "84e276bb23cc5b598c4d6ed3efe2330432895e7ff72176707d25ff3cd81f13d3"
+ },
+ {
+  "path": "v1.0.0/盖果篮盖子/QINGLOONG/0-173.tar",
+  "size": 21442058240,
+  "sha256": "29feff170376e97e66e2834ce5e68d0ded021d36d38f63a1a63e17b2a22de3ab"
+ },
+ {
+  "path": "v1.0.0/盖果篮盖子/QINGLOONG/112-224.tar",
+  "size": 21326438400,
+  "sha256": "0cc8687027bc6610b5ac7636a2721aebe4a7b494f50f69ee7bd76b15b52d8958"
+ },
+ {
+  "path": "v1.0.0/盖果篮盖子/QINGLOONG/174-336.tar",
+  "size": 21352273920,
+  "sha256": "1492c8e84ac90bb774f01056550b7fb16a6cd94d452640d93267b7e5dfb9bf8c"
+ },
+ {
+  "path": "v1.0.0/盖果篮盖子/QINGLOONG/225-347.tar",
+  "size": 21250447360,
+  "sha256": "0dad8bdae2cd5fe39b7cf760c0994742c37a38b6f1a12eaaa553a94891b8631c"
+ },
+ {
+  "path": "v1.0.0/盖果篮盖子/QINGLOONG/337-458.tar",
+  "size": 21217986560,
+  "sha256": "b5d4039d06063595bc806ce8052c3ffcc1220ce2ae4548fc3d256fe5993d5078"
+ },
+ {
+  "path": "v1.0.0/盖果篮盖子/QINGLOONG/348-460.tar",
+  "size": 21236008960,
+  "sha256": "4363a8382f8d5740893e11b55b92c6c57126960d2a8d6123929afc6ddc64c481"
+ },
+ {
+  "path": "v1.0.0/盖果篮盖子/QINGLOONG/459-588.tar",
+  "size": 21462312960,
+  "sha256": "b134a4fcef56157cee1fa86ede4e9de30c0da267ca56ec9532e0eb6c9e4864c5"
+ },
+ {
+  "path": "v1.0.0/盖果篮盖子/QINGLOONG/589-703.tar",
+  "size": 21415946240,
+  "sha256": "5d175ece535626640d28bc8f24223ed84f168d0ab80ae0762dffe2ee1ac91256"
+ },
+ {
+  "path": "v1.0.0/盖果篮盖子/QINGLOONG/704-817.tar",
+  "size": 21326899200,
+  "sha256": "6ccb18cbd67a31aace4c6dbd191c4906ecb263cd68e2b7e6da6d8142fa633c7b"
+ },
+ {
+  "path": "v1.0.0/盖果篮盖子/QINGLOONG/818-939.tar",
+  "size": 21404497920,
+  "sha256": "2bb0c7e8691f6a04b4bd64af1373b09f09185c638c52db7bced0d67ea81248d3"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/0-84.tar",
+  "size": 21396244480,
+  "sha256": "99e2f833722e48c4039237f79da2112a3fda85baca38a1be3fce92b9e918d7ef"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1006-1111.tar",
+  "size": 21472409600,
+  "sha256": "df476c5a7f2361ddeebf5eb5d5f152712e5338e7934c33f40578e3854b169eba"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1112-1212.tar",
+  "size": 21085777920,
+  "sha256": "07dd98237e26742dcd4aaa16e257cde4608d8bd8094ef489cf5bb590bc3abb59"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1213-1299.tar",
+  "size": 21389137920,
+  "sha256": "17bfacb2fde28d1e95e59ebbd81f9cd17526c26707e12323f54e7e4fb895bb40"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1300-1387.tar",
+  "size": 21430855680,
+  "sha256": "d7000c677f48ce192efb1492575c25db09dda7f1eed9137d3bc87d1ae4964f97"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1388-1469.tar",
+  "size": 21395425280,
+  "sha256": "48ac7a99fe7b0a734e1c1ad4b75328fae8f4f87266bc5671590cb00a84dafdc0"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1470-1562.tar",
+  "size": 21431203840,
+  "sha256": "d0fef73d221fb8d1347ad7ffac8a4a8fa3f62898dce08199b62aa97f840d53be"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1563-1658.tar",
+  "size": 21386813440,
+  "sha256": "e63ce1757196b5b427935248aeea7feaadfb76f4eae6b7441b0b036dc5ab7a30"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1659-1687.tar",
+  "size": 20887674880,
+  "sha256": "4e77025305862532188a47197bf8856f85e54293f3a021d8f633f3ca4fe63193"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1688-1714.tar",
+  "size": 20486471680,
+  "sha256": "a5bda6022c35bb82dff22f7106d4c45d084e9a7734ebba096efb20088d852b5c"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/170-251.tar",
+  "size": 21327441920,
+  "sha256": "15e70b461317235701a4217afb5146c266464571124af0bd5cfc02fc06f8cb39"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1715-1740.tar",
+  "size": 21022853120,
+  "sha256": "46a522b1bcea5e9448a7136477e9850659dd2ca489c08a5cb63fc41c29879b4f"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1741-1769.tar",
+  "size": 21242644480,
+  "sha256": "f949a2c1bf7d21a36e87e5a49abc53e8965f03bbb911dbf0e76129726b46ddba"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1770-1799.tar",
+  "size": 21147576320,
+  "sha256": "cf43bb289d518fa00d762216cb2616eaf9f7847c486ddc877c0ed62193d7cbbd"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1800-1825.tar",
+  "size": 21010831360,
+  "sha256": "0b4bd40db9834c77655e50bf43a5a7358801d98b6ce153f837f878fd4de4d86b"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1826-1851.tar",
+  "size": 21240360960,
+  "sha256": "3db830e021104e741bc477c8584cfed0bc882fcc6b8e489d2132636fe73da241"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1852-1879.tar",
+  "size": 21299578880,
+  "sha256": "cd4cecf7b4a6dbfc58df4669d27663bdc42da0637053ecadf24b11f708c1c65d"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1880-1906.tar",
+  "size": 21152061440,
+  "sha256": "d20339527c2d1e108b363f340cd49de6e9ee50928f62c36fee4c3d68511b8a4c"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1907-1934.tar",
+  "size": 21313413120,
+  "sha256": "3db36e38a13449d5941ec99027e9da7263767b1c0db49cd8443f1f88a0fd5630"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1935-1971.tar",
+  "size": 21219205120,
+  "sha256": "eb17b4841e42725a77ce73a6fc30bbfc8a391105a557decb3f2c8b8f0ace5b61"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/1972-2031.tar",
+  "size": 21226659840,
+  "sha256": "722d407042872e5ca7556e6ee39c90b3374aa43da696643ca2532e89ad31d7d1"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2032-2096.tar",
+  "size": 21380935680,
+  "sha256": "8e4b6c7aeca761797522065337eda83e3977aad96674599632d8c80c37e22f75"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2097-2164.tar",
+  "size": 21430917120,
+  "sha256": "dc8e6bbda9b0e1cb21993a288376da72670fde2366ca264a30e2d7c72ef1f642"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2165-2234.tar",
+  "size": 21264640000,
+  "sha256": "346ed02ec2198b8d043f61359b63d41980bc65b49f586f895dbe5939577f612b"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2235-2281.tar",
+  "size": 21346385920,
+  "sha256": "513b05c246f4c7e7ab71bdf42e0ed4fdd9a2299395a6ca9f5fe63e508e574e0e"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2282-2328.tar",
+  "size": 21098567680,
+  "sha256": "a65199978e26c6e3ef217a35c8ce683c33a7d2429d9be224498061f12063cad9"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2329-2376.tar",
+  "size": 21446164480,
+  "sha256": "a8726a91935f1bd1f68ab54a8f2d877785be578e55ff675567ddbbf7034bf04d"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2377-2430.tar",
+  "size": 21224775680,
+  "sha256": "61c6bb24ff1e204ad9b5bf3b135d98015f21c98510a7dace558ec010abe8ec93"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2431-2503.tar",
+  "size": 21220270080,
+  "sha256": "c9273515ec76cd22ff6f4f06b426c8d10cbb7132b80f4376ac77ffb3c40f50db"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2504-2582.tar",
+  "size": 21448929280,
+  "sha256": "db70440b1f4f0e4bc6f14441f5ddcedcd97f50c0d26b9dc51422c56c9d17a37a"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/252-356.tar",
+  "size": 21429616640,
+  "sha256": "f90572553d90e9b7465235f4507e334ea9adb52076b53ae46a52059eca8bb4f3"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2583-2666.tar",
+  "size": 21312235520,
+  "sha256": "2745b60ca38e46c35c38babdd6c499c7cd9e15ffcdb92cf77dc077c1a5fd2a49"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2667-2753.tar",
+  "size": 21299189760,
+  "sha256": "bfcbe56bb09107a3c1fc6df98280fac735f8286d8553137b32ac2893b8802fa5"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2754-2838.tar",
+  "size": 21339934720,
+  "sha256": "56294caf44c9f5b240c069f8ec279634a99901fd052293f24bef6347a3f68b04"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2839-2925.tar",
+  "size": 21422592000,
+  "sha256": "917b66b3d2753f755d1ab5d1ef9653e182ecd1751176c6df25b1670e904041a9"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/2926-3018.tar",
+  "size": 21308784640,
+  "sha256": "d28b58cfd3571a131885bd43d6cb331a14b27a8f928b62cd123888710e881012"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/3019-3102.tar",
+  "size": 21415864320,
+  "sha256": "0448c4b7417a9142b85e70ec2a4e4106df4737c7590d0ae89f10a0fb9a2c7238"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/3103-3328.tar",
+  "size": 21068226560,
+  "sha256": "dc5a4bc8caa00925dd13527f2d0e49b66f12e72184557152d9350b44c4ac6a16"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/3329-3377.tar",
+  "size": 21206507520,
+  "sha256": "adf3f4e0647e3fb0294663aa09f5381011092bbd060641065c4f5f2d4da0180b"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/3378-3429.tar",
+  "size": 21165066240,
+  "sha256": "b57236237a401f0c944ea28a743223a6fb82ff83275d16ba4ad8cc173fadf48f"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/3430-3486.tar",
+  "size": 21181091840,
+  "sha256": "7cd20766692dd8f61364dc31998bced5d613fe27f255d6093b5c6b5bd554097f"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/3487-3541.tar",
+  "size": 21157335040,
+  "sha256": "1bb17c25d9d45abb63ddeddee21af77dd4b2c9e3cb4a89eec9de9a22d208418f"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/3542-3608.tar",
+  "size": 21259857920,
+  "sha256": "a87304f0af5f2d24ab5aebb49bbd665397e18e10a80a6759228cd7ea2091cf67"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/357-465.tar",
+  "size": 21450752000,
+  "sha256": "66181c001fc69852183c1bbf3e4ee8d1d6cf103de4b7c223b5aa8bbc4d5cc3c8"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/3609-3678.tar",
+  "size": 21172725760,
+  "sha256": "ab5d7e2183efa79220dfed12e7f515adda9000b97857ff164e52fabdcbff587c"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/3679-3753.tar",
+  "size": 21459374080,
+  "sha256": "21f3f4803c9f1c10b0ff58a8a30876679c5fed413145bcdf97f360ed3811a8e8"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/3754-3829.tar",
+  "size": 21425510400,
+  "sha256": "dd58135eafe0453aad285d06ea8da529a66e837c9830a64f55fd77f4f292bc8d"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/3830-3902.tar",
+  "size": 21252147200,
+  "sha256": "84118b8277b2e978ce42ade0845bbf98c6b3ef858872556fd8590c9023dbfbe5"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/3903-3972.tar",
+  "size": 21251051520,
+  "sha256": "f766caced1e49ac0a8a083e04fb5d10f79a4fcd13c6b941af10b4cad1487ae78"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/3973-4032.tar",
+  "size": 21288499200,
+  "sha256": "3bffde76ea029aa9a19d5d5549b43f571fce92b564431435e439e7e3766b711d"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4033-4098.tar",
+  "size": 21316270080,
+  "sha256": "5f0694e2b74e2558ca95c8d724e3ff0803b85b545f2cee1df2b51a9f6a3b9e4f"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4099-4166.tar",
+  "size": 21151109120,
+  "sha256": "d0ebe89362cea34bf3e928473eee2b02bdd7dc16adddfb2677e3e32c3d34ab68"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4167-4232.tar",
+  "size": 21291315200,
+  "sha256": "94be67123b51a70d202f9ffa0549a7dd7f1fbaeb72bc236dd182030d543bd272"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4233-4297.tar",
+  "size": 21422315520,
+  "sha256": "1f005925e8169ddcffb2f32a3880314647dcefb98854a8645780af48bfd808ff"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4298-4358.tar",
+  "size": 21375344640,
+  "sha256": "612b9e24b5aaa6f064e276eee1f314b065b93c14026d13a9e365f6c0f952167d"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4359-4424.tar",
+  "size": 21389649920,
+  "sha256": "7ca5710d18d415cd201251f748df98434c88c60894897e277244d2aa022f7fb2"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4425-4498.tar",
+  "size": 21386147840,
+  "sha256": "34eccc708a5ff1c464192971a0f15b62eb5726ae837d0b0ce16ada38b4ff568e"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4499-4574.tar",
+  "size": 21265602560,
+  "sha256": "5b1e5f8ad958ab1cf3dd33c481a24ae7247e607821228079f02fd2214c5fddeb"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4575-4645.tar",
+  "size": 21465917440,
+  "sha256": "6a2a6d3d289ecc3ba2023efa3da2b694ab9c9a1ab68190998baedcee4bc99e1b"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4646-4693.tar",
+  "size": 20931676160,
+  "sha256": "a139abbc5795a2f07d1a2f87177735858a7e19b043363398f4e450695cdbf188"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/466-571.tar",
+  "size": 21342545920,
+  "sha256": "c0cfcbf84b8aabb555618dbb10d24655a243f91951c1a03bc0e08fab5721ce46"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4694-4734.tar",
+  "size": 21305794560,
+  "sha256": "3649cc585c9c2469d41c9d4f882348bff7f199155cd027ca832a2a94694f5ec8"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4735-4777.tar",
+  "size": 21114183680,
+  "sha256": "b54537f16e159fdf7c1c29b7b86c7a67b63a94efea3c696f6745f60b4cb5acd9"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4778-4821.tar",
+  "size": 21283287040,
+  "sha256": "11d4d17378ea6b5238e58c25cb53320552e3723e36bad2491d9bb48813ed83c9"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4822-4869.tar",
+  "size": 21399644160,
+  "sha256": "3620b6cae06d6fc89e6b22d6ba83f8fa8a1d383454272bf83d3ffaf9ca053175"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4870-4933.tar",
+  "size": 21143797760,
+  "sha256": "7f8bf3afee0adaf50da618c85458faa39fb84219bf3b8421bbfce169e17048b1"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4934-4998.tar",
+  "size": 21371166720,
+  "sha256": "2a8887f3afff5f46a2d75868138ad9e35537a7b4ed90ef1b51150ec9b5c226a6"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/4999-5068.tar",
+  "size": 21256355840,
+  "sha256": "f415b9406f7a48eee68dc17ea7580d1dcdff2803e2495a8cc1eadcbc2f366956"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/572-670.tar",
+  "size": 21230510080,
+  "sha256": "18e4051f303cbc2b81faed04b7a1022a2aa65fb0bc2e7fbe179d0d54927a45b7"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/671-752.tar",
+  "size": 21278474240,
+  "sha256": "1a0ba0fa2e1b0f76b3b560ae7aab02af08a6bba6c75539a311b476f29462e704"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/753-828.tar",
+  "size": 21332541440,
+  "sha256": "b11cf1ada974fa1b296d00781036f144feb9fab4d538e6acb402e82530767666"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/829-914.tar",
+  "size": 21321738240,
+  "sha256": "d1ae22f172b7d200c66f6bd017c300bdbd407815ba548a0a07eafad114b71ce9"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/85-169.tar",
+  "size": 21333422080,
+  "sha256": "9cebe89f0f352a8f4313f08f04f79ddcc8c264d40c9c5ee73edec899fb78b66a"
+ },
+ {
+  "path": "v1.0.0/电池抓取/QINGLOONG/915-1005.tar",
+  "size": 21354946560,
+  "sha256": "8a05b1715590bdda87f0a110bccd60ba910ddd9c85692c504f9ae955fb1bd845"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/0-58.tar",
+  "size": 21164277760,
+  "sha256": "25c882c2fae229968955f0979b057adcf146ba084c53b88116935bac5272e039"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1030-1085.tar",
+  "size": 21354557440,
+  "sha256": "74f519a611d4ae77453e4654a5055d2e0cb922a2c9b1034f40cf53c3abe951a9"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1086-1144.tar",
+  "size": 21204684800,
+  "sha256": "7aea1e4931d89eae725e8f6ab9f854c264314968c3ed69c97c937d8b0a959a42"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1145-1198.tar",
+  "size": 21343365120,
+  "sha256": "3e6ea8169af2e98482460d898f3076fb1152e94bf54bd33c70bbd985025ede60"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/117-172.tar",
+  "size": 21281587200,
+  "sha256": "d66bdebb1f4726846e25fafb2c8b6b6f9ab2f04e18778f32dd5932a41f72984e"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1199-1253.tar",
+  "size": 21351700480,
+  "sha256": "34303b9771c05a551173c336fdbe52fc3265412be68c2c7c2a178b1bf6ad4daa"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1254-1306.tar",
+  "size": 21365258240,
+  "sha256": "a4ef57a6aaeb2592a2bfe99871d31ebce406003f208d5eb3660b06f87e939a10"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1307-1358.tar",
+  "size": 21363118080,
+  "sha256": "fe112ee168c514993f112630b34b8e9eb1beebb2bc4c6c059150256a8ed8bc19"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1359-1413.tar",
+  "size": 21165056000,
+  "sha256": "5cb55189b41f11765df5af65dfd12ce69817071c11b4a20af3bdde2295ce207b"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1414-1473.tar",
+  "size": 21431121920,
+  "sha256": "7c340afe1af1a6d8204683c5e7698311644536d02decb8f309f915790e4dc888"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1474-1534.tar",
+  "size": 21306265600,
+  "sha256": "849ca413d8de191b501a4bbc276e520fdd91b5e7bd78f28b9925cbdbedaf3a06"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1535-1594.tar",
+  "size": 21239613440,
+  "sha256": "eec8dc629b6a910058a1fe824a15ce038e752001a834286e82b96e2434e9eb9c"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1595-1655.tar",
+  "size": 21377300480,
+  "sha256": "8875f953fa297f4cb52b64770709cc6b2f4fff7250d32fe750fa203ac526c2dd"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1656-1716.tar",
+  "size": 21168394240,
+  "sha256": "2703ade4d7ba1e1a10bc1858e4640b8c67c697f61b23b260b2ae230210b3b951"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1717-1780.tar",
+  "size": 21273016320,
+  "sha256": "5fffd626522f1e8c0c923de55b052780437bba83e201f81b70f5fcd6575fb1d4"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/173-231.tar",
+  "size": 21053399040,
+  "sha256": "88ca457389f29c259715270ec16abc44da1f73af15b22d2b70f31a11fea00d93"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1781-1840.tar",
+  "size": 21175746560,
+  "sha256": "c88d5f04da800734a3bf0f2c0fec445b16c68332a6c4d94026445ce66c519c28"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1841-1899.tar",
+  "size": 21399101440,
+  "sha256": "abf018dc1619e2d5acadafa8136118c24f756a9d7177a449907a1d91cd463038"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1900-1962.tar",
+  "size": 21159854080,
+  "sha256": "400c8e6a23b22aa31d0f5f1a7faba4abef90594a0bc4cd9c10a96aeaf3595a43"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/1963-2019.tar",
+  "size": 21187850240,
+  "sha256": "7d198ac35ca3ffe0b6e375f31b14614117af785a5bd9eb94fb6e03fe96ac27e2"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/2020-2077.tar",
+  "size": 21352437760,
+  "sha256": "b7b9d5343e6d8d5ec8592b519e78d90a124861ee440caab3970ad1439bbe3e2f"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/2078-2134.tar",
+  "size": 21158819840,
+  "sha256": "21d96bf074262a033f1155a10da7789c6c29856be7249a159c0cc1d963c5e889"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/2135-2194.tar",
+  "size": 21216737280,
+  "sha256": "b64bbcb93809c6c1357afd6cd2b2689f490dc146c05269a509b489883b842b48"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/2195-2253.tar",
+  "size": 21345996800,
+  "sha256": "f5fbefb90c0b88f3788f51b1c523e571e0d10d7be383b8b37f75673f6f2112aa"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/2254-2311.tar",
+  "size": 21397452800,
+  "sha256": "55ab7c3f077ce953c382bb1613b903d0fdfa78af7b4b9dcc5ec8b7026ef90c3b"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/2312-2369.tar",
+  "size": 20037111808,
+  "sha256": "0d686335d55192d5887db5c2e609fb6dab6f8fbd4e5208db9d80744f98645a03"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/232-285.tar",
+  "size": 21254297600,
+  "sha256": "1ff89cfbdeb864117a739e1ea8210784444eb0013d69a1a347ab2cfe58675d4b"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/286-343.tar",
+  "size": 21236398080,
+  "sha256": "7f08fbafb0c205b543eaec0c283614f97dc85b8166ab85a6e2b584495894d927"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3023-3066.tar",
+  "size": 20972769280,
+  "sha256": "070a4412218a28f86e96e915f7abf90f848e370cc8cf2553fef28f15e8b7156d"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3067-3109.tar",
+  "size": 21464893440,
+  "sha256": "fc5b05c7165cba4a489d1e10909d4b24668f057515b3625300528ee9af52813a"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3110-3165.tar",
+  "size": 21167923200,
+  "sha256": "d147e559590b026ce74a39ea02a32ff52c8e665fa2dd62fbd9d19102773ea590"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3166-3221.tar",
+  "size": 21262735360,
+  "sha256": "dcf5a5d8da80fb0011411011f3baae28d0ad514a50e0a72af968e34ca29d28a6"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3222-3277.tar",
+  "size": 21434818560,
+  "sha256": "b391781048122baaf365f2eb97481d7b34b77433ec0d7b340b8ec97f4276e9ee"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3278-3330.tar",
+  "size": 21314498560,
+  "sha256": "4622d1107fe4a4eafad4052501c40708947f58af31736bcbbfbeb84f8f6a4ba0"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3331-3385.tar",
+  "size": 21312870400,
+  "sha256": "99fe9ba58472811c634969c6871aafe8f21514bf455b0c4dc3fec010e6c7faa6"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3386-3445.tar",
+  "size": 21406730240,
+  "sha256": "db1424229163310204492671ec59a64665a4052a0eddde8e155bd14bb5c3430c"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/344-402.tar",
+  "size": 21334087680,
+  "sha256": "92831af5f307872826c8c3c37d08943a20a54b4c2bcc458f6d801868c65e0200"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3446-3504.tar",
+  "size": 21263400960,
+  "sha256": "40f809bf30ade48b6df7f5c6c8b302f7fccd529872e69d7c2ed489bf7134cc43"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3505-3560.tar",
+  "size": 21200834560,
+  "sha256": "8cb6e7dd3b17ae1307f022d9ca61da2c02ea13bdb45bb8df3ff90ce8fbfe1692"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3561-3618.tar",
+  "size": 21365524480,
+  "sha256": "64758f6f3d9b52e8701c06ac7e2c0b52c14bd592fa3ba09d2acd79d3218d6ece"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3619-3674.tar",
+  "size": 21221079040,
+  "sha256": "b754fdf9a2c6891e7fcde6aae7eff0891b11dca97f26f9a5451d44caf930cdf3"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3675-3731.tar",
+  "size": 21261905920,
+  "sha256": "ab82576d4403f891306e47df27ff5c00305e2f801dd689505560880ceaaadad8"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3732-3790.tar",
+  "size": 21466408960,
+  "sha256": "6a58431df6331b173427c1a76594b305c17e34cb371b1d24111477d5a4bad0a7"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3791-3850.tar",
+  "size": 21312686080,
+  "sha256": "57476f1cb29e16e22db1a912fb381e086eaf7fa7e57d6512179046d533a44799"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3851-3911.tar",
+  "size": 21425592320,
+  "sha256": "d0780bbdae69285c85d3c6ba2daab290410f887b7975f20c3fd9b689ab4cec34"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/3912-3971.tar",
+  "size": 21303930880,
+  "sha256": "dca88aa36765f05d42bc008c13e660a62c028e49df6f0f0d3b3e2841436ca1b5"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/403-462.tar",
+  "size": 21190850560,
+  "sha256": "bc6aa9e621f5f9784aa99e2eba403406fed12804bd9375aea393d568ee8c9485"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/463-523.tar",
+  "size": 21394165760,
+  "sha256": "ec9cd57eb62f2639c173344cca651799658b1a5473d66162c24290c243d4443a"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/524-582.tar",
+  "size": 21194506240,
+  "sha256": "4fe1d066eaf1aede402dbd1156bde3430fb9d1248e780e2461cab03e854a7c22"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/583-642.tar",
+  "size": 21356144640,
+  "sha256": "da8e84016abbb04726b9adb991f2aa19acfcc43c962597f4580c532a792b9787"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/59-116.tar",
+  "size": 21175459840,
+  "sha256": "2c59f0bfeabaf00bbc840de47c16486b8b8e7dd143592fdd474fbeae7c490634"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/643-700.tar",
+  "size": 21129144320,
+  "sha256": "85e799d12ad5ef765e5fa09511d4d571c9f0c8e122d31e7056e4597e6a32e74d"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/701-755.tar",
+  "size": 21430579200,
+  "sha256": "f6546c5b3fcb38d63d828179200c9f4434b9c56a340db97f87f2076734ae4f76"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/756-809.tar",
+  "size": 21472102400,
+  "sha256": "504536457dee685cd0e96bf69a482947714179fcf2b236bd0a68a02dc52b8985"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/810-859.tar",
+  "size": 21235968000,
+  "sha256": "911a6c0541af3f24e8e76113de8cab2d0956c86707fd3b19d669f697b58debde"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/860-916.tar",
+  "size": 21301790720,
+  "sha256": "c8b59bc0c356b9c59b749f34f272baa25f288dadf8daac7b9b2a51c632184648"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/917-972.tar",
+  "size": 21205248000,
+  "sha256": "650424912cb782767b7595d25f4174c98ba3b607754a36d8ee08c1f8e713b026"
+ },
+ {
+  "path": "v1.0.0/快餐分拣/ZY-A2D/973-1029.tar",
+  "size": 21186775040,
+  "sha256": "3cc9c769ec8040d9a9d127c6e355ab0e97f642f0f63e40baf1f3c664ff2cebd4"
+ },
+ {
+  "path": "v1.0.0/人机交互_百岁山/QINGLOONG/3e6bbdfb-c070-4cc0-b162-6712c3cbdd91.obs.temp",
+  "size": 21429073920,
+  "sha256": "d24ddc4cd0746ae5bf2856c60eb4f42db617b595f15bf06ecf8c67d56d0fd337"
+ },
+ {
+  "path": "v1.0.0/人机交互_百岁山/QINGLOONG/5674a86f-0244-49f6-8850-fccec806762a.obs.temp",
+  "size": 21436282880,
+  "sha256": "2601de9c75d82cfb89ba462b15fa7b42994e26757031d63b102a4930db526629"
+ },
+ {
+  "path": "v1.0.0/人机交互_百岁山/QINGLOONG/60f378b3-cde7-439b-be34-70ad7d778505.obs.temp",
+  "size": 21422561280,
+  "sha256": "459a91fa69f43d650ce58d8a91ed0423d11a8238a4b30646b29805139f878ed8"
+ },
+ {
+  "path": "v1.0.0/人机交互_百岁山/QINGLOONG/7ae3c687-d295-486e-b6a6-07046f9250aa.obs.temp",
+  "size": 21441955840,
+  "sha256": "b714cb8e2c790b02033f131176784d42cfa53e170df01267313596dc652092b7"
+ },
+ {
+  "path": "v1.0.0/人机交互_百岁山/QINGLOONG/dda5ac60-b673-4e24-a4d5-2fffa7cb2bba.obs.temp",
+  "size": 21347635200,
+  "sha256": "a7ab1dd9cfc9820ea7f53a6ce76bd7feb0f39c39741facd9bce9381ff7c48700"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/0-104.tar",
+  "size": 21346652160,
+  "sha256": "cfcafc2d42d53c50a87317660a02bf5270341d48622a90102dfccaa1ab4678d1"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/105-186.tar",
+  "size": 21461923840,
+  "sha256": "d3963b8eb470dfbb226696a840e8419e730a91b8724cecd6573c074511b12603"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/1072-1163.tar",
+  "size": 21392087040,
+  "sha256": "45a26dc9a02eddfe06d201e4be90eb8a26f2dd2c015954a58ab8c7722b9e73f7"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/1164-1235.tar",
+  "size": 21225902080,
+  "sha256": "7cc9c3eb0ce5c7b8df7ee2af31adb8331dae2f2b819260abacd6f4c12af02d4c"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/187-240.tar",
+  "size": 21387264000,
+  "sha256": "c51b0c55539c5f6e26bac48e11090a1e47220508291a3875bde6af3a81b02851"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/241-299.tar",
+  "size": 21364807680,
+  "sha256": "8e1f50f4950e1e88957cff3309ab7684fd0ddbda5631d559c486aee9f9ad8f08"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/300-358.tar",
+  "size": 21184768000,
+  "sha256": "a7e00b0a4317bda4bc22aab64bc6636f946ad7311a2f446f3c39fd48fbc6355c"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/359-416.tar",
+  "size": 21378877440,
+  "sha256": "bd3b81f2458a5fc07f1768055819228dc091ba444d038d04bfa3948387b219dc"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/417-498.tar",
+  "size": 21455431680,
+  "sha256": "b1f099b9f646f4d2fdb49b2a280e8a4e9611c968ac3a3b66b53f193e9af966e2"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/499-638.tar",
+  "size": 21251973120,
+  "sha256": "993743867794dedae4ad47349cb6832a366457d3070737135f0a4c0794d82c1a"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/639-713.tar",
+  "size": 21263585280,
+  "sha256": "0da2a791d36ee0f0ad4ad19a0a5bc6a309b24a7f9d7e4c59432574034ca4d451"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/714-806.tar",
+  "size": 21419673600,
+  "sha256": "02817fc7d06ddaf0792d96cf43baaa72bf1b278078b83769e7c6d650f64e8674"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/807-891.tar",
+  "size": 21308119040,
+  "sha256": "e29beca4bf3b12a6a028c4d9c26f7dcc6e8a50398288b71cad8656688545eb2a"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/892-982.tar",
+  "size": 21380290560,
+  "sha256": "bd0193cf228c6ab1d7d0cd4e2f318341fb783379020466912ec5f85e319d1135"
+ },
+ {
+  "path": "v1.0.0/桌面垃圾清理/QINGLOONG/983-1071.tar",
+  "size": 21280000000,
+  "sha256": "8c2d465ff4583fca214a11efea203169a2b3737d66b086c12b33aa2886989868"
+ },
+ {
+  "path": "v1.0.0/海绵拖把清洁有色污渍/ZY-A2D/0-55.tar",
+  "size": 21204643840,
+  "sha256": "1824b79e08afdbe7e17b5b610cb9868fe8fd0b3c4faff3f972928be927665976"
+ },
+ {
+  "path": "v1.0.0/海绵拖把清洁有色污渍/ZY-A2D/114-174.tar",
+  "size": 21172838400,
+  "sha256": "df08dde22eb5e92c4dac03f8559f8c2bc712b275f2971d8196ab9b4894b45c10"
+ },
+ {
+  "path": "v1.0.0/海绵拖把清洁有色污渍/ZY-A2D/175-234.tar",
+  "size": 21443522560,
+  "sha256": "2acad1af760add4ec40348effc61007f03b747a8dbe35259b7c3b2ebc6b8e267"
+ },
+ {
+  "path": "v1.0.0/海绵拖把清洁有色污渍/ZY-A2D/235-296.tar",
+  "size": 21167646720,
+  "sha256": "de20b882dfb4c95db2678749eae0509c276155641c30fd19ead02a5a35a909c3"
+ },
+ {
+  "path": "v1.0.0/海绵拖把清洁有色污渍/ZY-A2D/297-356.tar",
+  "size": 21383669760,
+  "sha256": "38e6cbf13ca4c26cda28e112b6ef4521d86bb77b5118ce36542a5d1340606e11"
+ },
+ {
+  "path": "v1.0.0/海绵拖把清洁有色污渍/ZY-A2D/357-417.tar",
+  "size": 21149286400,
+  "sha256": "7d8775e2e99d714bdf1ec1131be78e85162c4c2d6fbf662aa3c422d335f07ad0"
+ },
+ {
+  "path": "v1.0.0/海绵拖把清洁有色污渍/ZY-A2D/418-475.tar",
+  "size": 21241917440,
+  "sha256": "f0dce3bd02c21bd52dfac29ca5d399659712973158c924dc577282d01269527c"
+ },
+ {
+  "path": "v1.0.0/海绵拖把清洁有色污渍/ZY-A2D/476-533.tar",
+  "size": 21064120320,
+  "sha256": "fef59dacfc23b7c4135caaaca189f2b6acf19de33302263e377ceb5746a97056"
+ },
+ {
+  "path": "v1.0.0/海绵拖把清洁有色污渍/ZY-A2D/534-594.tar",
+  "size": 21158410240,
+  "sha256": "5ec42f4e3161d080f7dbd3832ab22593e4a547634c1d6016f696c05e378cb369"
+ },
+ {
+  "path": "v1.0.0/海绵拖把清洁有色污渍/ZY-A2D/56-113.tar",
+  "size": 21146695680,
+  "sha256": "cb1e5c071fc7ed766ff93e59ca78f8acadfa3b218703553a88f08d8b2db74d78"
+ }
+]
